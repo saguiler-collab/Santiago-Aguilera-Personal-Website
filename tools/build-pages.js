@@ -154,7 +154,7 @@ const proseWords = (p) => [p.intro, ...(p.body || []), ...(p.steps || []).map((x
   .join(" ").split(/\s+/).filter(Boolean).length;
 const isThin = (p) => Boolean(p.tbd) && proseWords(p) < PROSE_MIN_WORDS;
 
-/* A place page takes its country's flag colours as the accent, over the section's
+/* A place page takes its country's flag colors as the accent, over the section's
    palette. Set on the root so the whole page follows, the scroll rail included. */
 const PAGE_COUNTRY = {
   "Place-Mexico.dc.html": "mexico",
@@ -170,16 +170,16 @@ const PAGES = [
   /* ---------------------------------------------------------- landings ---- */
   {
     file: "Leadership.dc.html", section: "leadership", kind: "landing",
-    eyebrow: "Leadership & service", title: "What I organise, and who it is for",
-    lede: "Founding a chapter, directing a newsroom, and the hours that do not show up on a transcript.",
+    eyebrow: "Leadership & service", title: "What I organize",
+    lede: "A club I started, a newsroom I run, and service hours.",
     desc: "HOSA, GVMUN, hospital shadowing, volunteering, and the Perkiomenite.",
-    intro: "These are the things where the work was not assigned to me. Each one started as a gap I noticed. A club that did not exist. A newsroom that needed running. A waiting room where nobody spoke Spanish.",
+    intro: "These are things I took on myself. I started the HOSA chapter at Perkiomen because the school did not have one. I direct the journalism team at GVMUN and lead the school paper. The rest is service work and student government.",
     cards: [
       { eyebrow: "Founder & President", title: "HOSA", href: "Leadership-HOSA.dc.html", body: "Founded Perkiomen's chapter to create opportunities for students interested in healthcare." },
       { eyebrow: "Delegate", title: "Model UN", href: "Leadership-MUN.dc.html", body: "Representing Nigeria in SPECPOL at Princeton, and Eagle MUNC." },
       { eyebrow: "Director of Journalism", title: "GVMUN", href: "Leadership-GVMUN.dc.html", body: "Six articles on world issues, published to the Global Virtual Model United Nations newsletter. Read them all." },
       { eyebrow: "Student government", title: "Student Council / Senate", href: "Leadership-StudentCouncil.dc.html", body: "Representing classmates at ISPS, and student government at Perkiomen." },
-      { eyebrow: "Clinical", title: "Hospital Shadowing", href: "Leadership-Shadowing.dc.html", body: "Time on the floor, watching how care actually gets delivered." },
+      { eyebrow: "Clinical", title: "Hospital Shadowing", href: "Leadership-Shadowing.dc.html", body: "Eleven days at a public pediatric hospital in Veracruz." },
       { eyebrow: "Service", title: "Volunteering", href: "Leadership-Volunteering.dc.html", body: "Community work, in and out of school." },
       { eyebrow: "Co-Editor-in-Chief", title: "The Perkiomenite", href: "Leadership-Perkiomenite.dc.html", body: "Leading and writing for the school paper." }
     ],
@@ -188,13 +188,13 @@ const PAGES = [
   },
   {
     file: "Activities.dc.html", section: "activities", kind: "landing",
-    eyebrow: "Activities", title: "Water, weight, road",
-    lede: "Three commitments. Music is such a big part of the story that it has a section of its own.",
+    eyebrow: "Activities", title: "Swimming, lifting, running",
+    lede: "Swimming, lifting and running. Music has its own section.",
     desc: "Varsity swimming, Olympic weightlifting, and road racing.",
-    intro: "None of these are electives I picked up at Perkiomen. Water and weight moved with me across six countries, and running started in Trinidad and has not stopped since. Music, the fourth, has its own section, Music & Drums.",
+    intro: "I swim varsity at Perkiomen. I started lifting in August 2024, and I started running in Trinidad and still do. Music has its own section, Music & Drums.",
     cards: [
-      { eyebrow: "Varsity", title: "Swimming", href: "Activities-Swimming.dc.html", body: "Morning sets, meets, and the part of the day that keeps the rest of it in order." },
-      { eyebrow: "Olympic lifting", title: "Weightlifting", href: "Activities-Weightlifting.dc.html", body: "Snatch and clean & jerk, programmed year-round." },
+      { eyebrow: "Varsity", title: "Swimming", href: "Activities-Swimming.dc.html", body: "Varsity at Perkiomen, and a Most Improved award." },
+      { eyebrow: "Olympic lifting", title: "Weightlifting", href: "Activities-Weightlifting.dc.html", body: "Training since August 2024, and my numbers." },
       { eyebrow: "Road racing", title: "Running", href: "Activities-Running.dc.html", body: "The RBC Race for the Kids 15K, three years running, and years of 5Ks across Trinidad." }
     ],
     slots: [{ key: "activities-hero", ratio: "1050 / 1400", label: "In the Perkiomen weight room" }],
@@ -206,8 +206,8 @@ const PAGES = [
     file: "Place-Mexico.dc.html", section: "about", parent: { label: "About", href: "About.dc.html" },
     eyebrow: "About · Mexico", title: "Monterrey", lede: "Nuevo León, Mexico. From 2011, age three.",
     desc: "Monterrey, Nuevo León. AIM and LICEO, and the city I measure every other place against.",
-    intro: "The third country but the first one I actually remember. School started here: AIM first, then LICEO. Spanish stopped being the language my parents spoke and became the language I thought in.",
-    body: ["It is still the place I compare everything to. When I describe a city as hot, or loud, or close, Monterrey is the baseline I am measuring against."],
+    intro: "We moved to Monterrey in 2011, when I was three. It is the first place I remember. I went to AIM first and then to LICEO.",
+    body: ["It is still the city I compare every other place to."],
     media: [
       {
         "title": "Dressing up",
@@ -243,31 +243,31 @@ const PAGES = [
     file: "Place-Colombia.dc.html", section: "about", parent: { label: "About", href: "About.dc.html" },
     eyebrow: "About · Colombia", title: "Bogotá", lede: "Colombia. December 2016, age eight.",
     desc: "Bogotá, Colombia. Colegio Tilata in La Calera, altitude, and a second accent.",
-    intro: "Colegio Tilata, in La Calera, just outside the city. Bogotá sits at 2,640 metres, and the first thing the altitude teaches you is that running is different here.",
+    intro: "We moved to Bogotá in December 2016, when I was eight. I went to Colegio Tilatá in La Calera, just outside the city.",
     media: [
       {
         "title": "Arriving at altitude",
         "body": [
-          "Bogotá sits at 2,640 metres, and the first thing the altitude teaches you is that running is different here. We arrived in December 2016, when I was eight."
+          "Bogotá sits at 2,640 meters, and running felt different at that altitude. We arrived in December 2016, when I was eight."
         ]
       },
       {
         "title": "Colegio Tilatá",
         "body": [
-          "I went to Colegio Tilatá, in La Calera, just outside the city, in the grey uniform you can see here."
+          "I went to Colegio Tilatá, in La Calera, just outside the city, in the gray uniform you can see here."
         ],
         "slots": ["co-9"]
       },
       {
-        "title": "Learning that Spanish is not one language",
+        "title": "Spanish in Colombia",
         "body": [
-          "The accent, the slang and the register all shifted, and I had to shift with them. That was the first time I remember consciously adapting to fit a room."
+          "The Spanish in Colombia sounded different from the Spanish I grew up with. The accent and the slang changed, and I had to change with them."
         ]
       },
       {
-        "title": "Where the Venezuela question started",
+        "title": "Where my Venezuela paper started",
         "body": [
-          "Bogotá is also where I first saw Venezuelan migration up close. It was in the news, on the streets, and in my brother's classroom, where classmates were refugees. Years later, in Trinidad, it became my research paper."
+          "Bogotá is also where I first saw Venezuelan migration up close. It was in the news and on the streets. In my brother's classroom, some of his classmates were refugees. Years later, in Trinidad, it became my research paper."
         ]
       },
       {
@@ -303,8 +303,8 @@ const PAGES = [
     file: "Place-Panama.dc.html", section: "about", parent: { label: "About", href: "About.dc.html" },
     eyebrow: "About · Panama", title: "Ciudad de Panamá", lede: "Panama. July 2019, age ten.",
     desc: "Ciudad de Panamá. The International School of Panama, and SonoArte, where I started drumming.",
-    intro: "The International School of Panama for class, and SonoArte for the thing that actually changed how I spend my time: this is where I started playing drums.",
-    body: ["Drumming became the way I think. It is the one activity that has followed me into every country since, and the reason walking into a new school with a music room never felt like walking in cold."],
+    intro: "I went to the International School of Panama. This is also where I started playing drums, at SonoArte.",
+    body: ["I have kept playing drums in every place since. The Music & Drums section tells that story."],
     facts: [["Arrived", "July 2019"], ["School", "International School of Panama"], ["Music", "SonoArte"]],
     slots: [
       { key: "pa-4", ratio: "3 / 4", label: "At the Cerro Ancón nature reserve" },
@@ -318,24 +318,24 @@ const PAGES = [
     file: "Place-Trinidad.dc.html", section: "about", parent: { label: "About", href: "About.dc.html" },
     eyebrow: "About · Trinidad & Tobago", title: "Port of Spain", lede: "Trinidad & Tobago. August 2021, age twelve.",
     desc: "Port of Spain. The International School of Port of Spain, Student Council, Stronger Together, and SonoArte online.",
-    intro: "The International School of Port of Spain. I arrived as schools everywhere were working out how to come back from remote learning, which turned out to be the thing worth working on.",
+    intro: "We moved to Port of Spain in August 2021, when I was twelve, and I went to the International School of Port of Spain. Schools were coming back from remote learning, and that is where Stronger Together started.",
     media: [
       {
         "title": "Student Council and Stronger Together",
         "body": [
-          "I joined Student Council, and helped run Stronger Together, a student-led initiative supporting classmates through the return to in-person school. It was the first time I saw a student idea actually change how a school felt."
+          "I joined Student Council and helped run Stronger Together. It was a student-led initiative to support classmates through the return to in-person school."
         ]
       },
       {
         "title": "The drums carried over",
         "body": [
-          "I kept taking SonoArte online from Panama, so the kit stayed part of the week through the move."
+          "I kept taking lessons with SonoArte, the Panama school, online."
         ]
       },
       {
-        "title": "What it left me",
+        "title": "My Personal Project",
         "body": [
-          "By the time I left, the place had given me my Personal Project too: a paper on Venezuelan migration to Trinidad, the country I had just spent four years living in."
+          "My Personal Project came from living here. It is a paper on Venezuelan migration to Trinidad and Tobago."
         ]
       },
       {
@@ -371,13 +371,13 @@ const PAGES = [
       {
         "title": "Coming back",
         "body": [
-          "Coming back meant arriving in my own birth country as a newcomer: Spanish was my first language, and the last time I lived in the United States I was two."
+          "I came back to the United States in August 2025, at sixteen. I was a newcomer in the country I was born in. Spanish was my first language, and the last time I lived here I was two."
         ]
       },
       {
         "title": "Pennsburg",
         "body": [
-          "Pennsburg is the first place I have lived without my family in the same building. Health science, HOSA, Model UN, the Perkiomenite, varsity swimming and the rock band all live here. The Perkiomen page has the full picture."
+          "Pennsburg is the first place I have lived without my family. Health science, HOSA, Model UN, the Perkiomenite, varsity swimming and the rock band are all here. The Perkiomen page has more."
         ]
       },
       {
@@ -403,7 +403,7 @@ const PAGES = [
     file: "Academics-ISPS.dc.html", section: "academics", parent: { label: "Academics", href: "Academics.dc.html" },
     eyebrow: "Academics · Trinidad & Tobago", title: "International School of Port of Spain", lede: "2021–2025. Student Council, and Stronger Together.",
     desc: "ISPS. Student Council and the Stronger Together initiative.",
-    intro: "ISPS is where I first took on something school-wide rather than something assigned. Student Council meant representing my class and actually running events; Stronger Together meant building the support I wished had existed.",
+    intro: "I went to ISPS from 2021 to 2025, in grades 7 to 10. I was on Student Council and helped start Stronger Together. I also played in AP Vybz, the school's music club, and finished the IB Middle Years Programme.",
     media: [
       {
         "title": "The school",
@@ -412,7 +412,7 @@ const PAGES = [
           "The year runs on a northern-hemisphere calendar: two semesters, late August to mid-January and mid-January to late June, split into four grading periods."
         ],
         "points": [
-          ["Small", "308 students and 47 faculty in 2026, so a Student Council or a club is run by a handful of people who all know each other."],
+          ["Small", "308 students and 47 faculty in 2026."],
           ["Mixed", "56.2% of students come from the receiving state, Trinidad and Tobago, 18.2% are U.S. citizens and 25.6% are from third countries. Students represent Trinidad and Tobago, the USA, the UK, Canada and France."],
           ["Divisions", "113 in elementary, 57 in middle school, 125 in high school and 13 in PreK."]
         ],
@@ -425,16 +425,15 @@ const PAGES = [
         ],
         "points": [
           ["IB, AP and the American Diploma", "All three are offered in high school."],
-          ["Standardised tests", "MAP and the SAT are offered. The ACT is not."],
+          ["Standardized tests", "MAP and the SAT are offered. The ACT is not."],
           ["Accreditation", "NEASC, with a U.S. Principal Officer's representative holding a voting seat on the school board."],
-          ["Language", "Spanish is the language offered, which suited a student whose first language it was."]
+          ["Language", "Spanish is the language offered."]
         ]
       },
       {
         "title": "Student Council and Stronger Together",
         "body": [
           "Student Council meant representing my class and running school-wide events. Stronger Together was a student-led initiative supporting classmates through the return to in-person school after remote learning.",
-          "The problem was not academic. A lot of people had quietly stopped knowing how to be around each other.",
           "I was also my homeroom's representative, one of the white-shirted Student Council members in the photo."
         ],
         "slots": ["isps-8"]
@@ -456,18 +455,18 @@ const PAGES = [
       {
         "title": "Finishing the MYP",
         "body": [
-          "I came out of the IB Middle Years Programme with the highest MYP score in my class, and a bilingual diploma on top of it, earned for completing the programme in two languages. The Personal Project, the Venezuelan migration paper, was the capstone."
+          "I finished the IB Middle Years Programme with the highest MYP score in my class. I also earned the MYP Bilingual Diploma, for completing the program in English and Spanish. My Personal Project was the Venezuelan migration paper."
         ],
         "points": [
           ["Highest MYP score in my class", ""],
           ["MYP Bilingual Diploma", "Completed in English and Spanish, confirmed by the IB Bilingual Certificate."],
-          ["Personal Project Award", "The self-directed project, carried end to end."]
+          ["Personal Project Award", "For my Personal Project."]
         ]
       },
       {
         "title": "The IB results",
         "body": [
-          "The International Baccalaureate certificate for the May 2025 session, issued on August 21, 2025. Every service-as-action requirement was fully satisfied, and the Personal Project came back with a 7, the top mark."
+          "These are my IB Middle Years Programme results for the May 2025 session, issued on August 21, 2025. I fully met every service-as-action requirement. My Personal Project got a 7, the top mark."
         ],
         "points": [
           ["Personal Project", "7"],
@@ -484,7 +483,7 @@ const PAGES = [
       {
         "title": "The bilingual certificate",
         "body": [
-          "Alongside the results, the IB issued the Bilingual Certificate of the International Baccalaureate, dated the same day, which confirms the MYP Bilingual Diploma: the Middle Years Programme completed in two languages."
+          "The IB issued my Bilingual Certificate the same day. It confirms the MYP Bilingual Diploma: I completed the program in two languages."
         ],
         "points": [
           ["Awarded by", "The International Baccalaureate, Geneva."],
@@ -496,7 +495,7 @@ const PAGES = [
       {
         "title": "The Mr. Jeffries Memorial Award",
         "body": [
-          "The Mr. Jeffries Memorial Award honours students who show loyalty and dedication to the ISPS community. It remembers G. Jeffrey Sieunath (1938–2005), who provided 11 years of transportation services to the school, and the plaque in the school lists one winner a year in each of its three divisions. My name is on it for 2023, in the Middle School column, and I was given a plaque of my own for the 2022–2023 academic year."
+          "The Mr. Jeffries Memorial Award is for loyalty and dedication to the ISPS community. It is named for G. Jeffrey Sieunath (1938 to 2005), who provided 11 years of transportation services to the school. The school's board lists one winner a year in each division. I won it for Middle School in 2023, and I got a plaque of my own for the 2022 to 2023 school year."
         ],
         "points": [
           [
@@ -505,7 +504,7 @@ const PAGES = [
           ],
           [
             "In the school's words",
-            "ISPS says the award honours those who embody a single, powerful word: “Exemplary”. It captures the traits the school values: dedication, integrity, optimism, curiosity, care and global-mindedness."
+            "ISPS says the award honors students who embody one word: “Exemplary”. It lists dedication, integrity, optimism, curiosity, care and global-mindedness."
           ],
           [
             "Division and year",
@@ -524,7 +523,7 @@ const PAGES = [
       {
         "title": "Collecting awards",
         "body": [
-          "Most of the certificates on this page were handed over on a stage. This is one of those ceremonies, with the school's flags behind us."
+          "Shaking hands on stage at one of the awards ceremonies."
         ],
         "slots": [
           "isps-15"
@@ -533,7 +532,7 @@ const PAGES = [
       {
         "title": "The same subjects, year after year",
         "body": [
-          "English earned an award in every one of the four years. The others kept coming back, which is a more honest description of where my attention goes than anything I could claim about myself."
+          "I won an English award in all four years. The subjects below came up more than once too."
         ],
         "points": [
           ["English", "Grades 7, 8, 9 and 10."],
@@ -546,7 +545,7 @@ const PAGES = [
       {
         "title": "In the design workshop",
         "body": [
-          "Design was one of the classes I kept coming back to, with a Most Dedicated Designer award in Grade 7, a web design Certificate of Excellence in Grade 8 and Academic Excellence in Design I in Grade 9. It was also the one where the work was physical: measuring plywood, marking cuts and running a circular saw, with goggles on."
+          "Design earned me three awards: Most Dedicated Designer in Grade 7, a web design Certificate of Excellence in Grade 8, and Academic Excellence in Design I in Grade 9. In the workshop we measured plywood, marked cuts and used a circular saw."
         ],
         "slots": [
           "isps-17"
@@ -555,10 +554,10 @@ const PAGES = [
       {
         "title": "Side projects",
         "body": [
-          "A few small projects sat alongside the main coursework, some of them built with classmates."
+          "Smaller projects I did next to my main classes, some of them with classmates."
         ],
         "points": [
-          ["Shell Shock", "A World War I project we built together in class: a model trench in a black cardboard box, with barbed wire, soil, a wooden figure clutching its head and cut-out posters about shell shock."],
+          ["Shell Shock", "A World War I project we built together in class. It is a model trench in a black cardboard box, with barbed wire, soil, a wooden figure holding its head and cut-out posters about shell shock."],
           ["Guayasamín", "For Spanish class I recreated “Madre y Niño con Fondo Amarillo” by Oswaldo Guayasamín, scaling the original to my board with one scale factor and repainting it in my own palette. I also gave a short cultural presentation on him."]
         ],
         "slots": ["isps-22", "isps-5"]
@@ -566,7 +565,7 @@ const PAGES = [
     {
         "title": "Where the Venezuela paper came from",
         "body": [
-          "The clearest thread runs through Individuals & Societies. Grade 9 spent weeks on migration, and ten days after I turned in that unit's paper I was already listing Venezuelan migration as a Personal Project topic. The coursework is where the questions came from."
+          "In Grade 9 Individuals & Societies we spent weeks on migration. Ten days after I turned in that unit's paper, I listed Venezuelan migration as a Personal Project topic."
         ]
       },
       {
@@ -577,7 +576,7 @@ const PAGES = [
           ["Secondary Schools Games, 2025", "Took part, in running."],
           ["Debate Club and Journalism Club", "Arguing a position, and writing for the school."],
           ["High school basketball", "The Caimans Champions Challenge 2025, U17 Boys."],
-          ["In-class debates", "Doping in sport, zoos, phones at school. Arguing a position in front of people who disagree stopped feeling unusual well before Model UN did the same thing at Perkiomen."]
+          ["In-class debates", "Doping in sport, zoos and phones at school."]
         ]
       }
     ],
@@ -700,13 +699,13 @@ const PAGES = [
     file: "Academics-Perkiomen.dc.html", section: "academics", parent: { label: "Academics", href: "Academics.dc.html" },
     eyebrow: "Academics · Pennsylvania", title: "Perkiomen School", lede: "Pennsburg, Pennsylvania. Boarding since August 2025.",
     desc: "Perkiomen School. Health science track, HOSA, Model UN, journalism, swimming, and the rock band.",
-    intro: "Perkiomen is where the separate threads finally started pointing the same direction. The health science track is the academic spine; almost everything else on this site either feeds it or balances it.",
-    body: ["My first room was small, with a desk, a bed and a window, and it was the start of my own adventure. Boarding changed how I work. Nobody schedules your evening for you, which means the difference between a good week and a wasted one is entirely a decision you make on Sunday."],
+    intro: "I board at Perkiomen and I am on the health science track. Most of my clubs, sports and leadership roles are here too.",
+    body: ["My first room was small, with a desk, a bed and a window. It was the start of my own adventure. Boarding changed how I work. Nobody schedules my evenings, so I plan each week myself."],
     media: [
       {
         "title": "What I do here",
         "body": [
-          "Perkiomen is where I have said yes to the most. Alongside the health science track I run or take part in:"
+          "Alongside the health science track, I do these:"
         ],
         "points": [
           [
@@ -748,7 +747,7 @@ const PAGES = [
       {
         "title": "Awards night",
         "body": [
-          "At Perkiomen's awards ceremony I was called up for two awards: the Medical Spirit and Promise Award, presented through Perkiomen's medical institute, and a Science and Math Award from the Rochester Institute of Technology that comes with a scholarship."
+          "I was called up for two awards at Perkiomen's awards ceremony. One is the Medical Spirit and Promise Award, presented through Perkiomen's medical institute. The other is a Science and Math Award from the Rochester Institute of Technology, which comes with a scholarship."
         ],
         "points": [
           [
@@ -785,7 +784,7 @@ const PAGES = [
     facts: [["Arrived", "August 2025"], ["Track", "Health science"], ["Status", "Boarding student"]],
     awards: {
       title: "Awards at Perkiomen",
-      lede: "Junior year. One for the medical track, one for maths and science, one from the pool.",
+      lede: "Junior year. One for the medical track, one for math and science, one from the pool.",
       groups: [
         { title: "Grade 11", items: [
           { label: "Medical Spirit & Promise Award", detail: "Presented through Perkiomen's medical institute, for the health science track and the work around it." },
@@ -822,25 +821,25 @@ const PAGES = [
     file: "Academics-ExeterSummer.dc.html", section: "academics", parent: { label: "Academics", href: "Academics.dc.html" },
     eyebrow: "Academics · Summer program", title: "Exeter Summer", lede: "Phillips Exeter Academy.",
     desc: "Exeter Summer at Phillips Exeter Academy. Coursework and Harkness-style seminars.",
-    intro: "Exeter Summer at Phillips Exeter Academy. Exeter teaches around the Harkness table. Twelve students, one oval table, and no lecture to hide behind.",
+    intro: "I spent summer 2025 at Phillips Exeter Academy. Exeter teaches around the Harkness table: twelve students and one oval table.",
     media: [
       {
         "title": "The Hamm '55 Leadership Program",
         "body": [
-          "Not a general academic sampler: a track built around social justice and community engagement, focused on the philosophy, interpretation and execution of leadership."
+          "This track is built around social justice and community engagement. It focuses on the philosophy, interpretation and execution of leadership."
         ],
         "points": [
           [
             "Practical leadership seminar",
-            "The project was physical, not written: models that show what violence and a lack of opportunity do to people cut off by discrimination, with the design carrying part of the argument."
+            "We built models that show what violence and a lack of opportunity do to people cut off by discrimination. The project was physical, not written."
           ],
           [
             "Leadership analysis",
-            "I investigated and presented Franklin Delano Roosevelt's leadership, set against the models we had been taught."
+            "I investigated and presented the leadership of Franklin Delano Roosevelt and compared it to the models we had been taught."
           ],
           [
             "Edward M. Kennedy Institute",
-            "A visit that made policy a lot less abstract."
+            "A visit during the program."
           ]
         ],
         "slots": [
@@ -849,9 +848,9 @@ const PAGES = [
         ]
       },
       {
-        "title": "Underneath",
+        "title": "Besides leadership",
         "body": [
-          "Underneath the leadership track sat the ordinary reason most people go to a summer program: online SAT preparation, and advanced mathematics on introductory calculus."
+          "I also did online SAT prep and an advanced math course on introductory calculus."
         ]
       },
       {
@@ -882,8 +881,8 @@ const PAGES = [
     readers: [
       {
         "kicker": "The project",
-        "heading": "Believe It or Not, from top to bottom",
-        "intro": "The seminar's project asked us to make the impact of violence and lack of opportunity visible. These pages are part of that work. The figures are the ones printed on the designs.",
+        "heading": "Believe It or Not",
+        "intro": "The seminar project asked us to make the impact of violence and lack of opportunity visible. These pages are part of that work. The numbers are the ones printed on the designs.",
         "items": [
           {
             "kicker": "Awareness design",
@@ -920,12 +919,12 @@ const PAGES = [
     file: "Academics-CompBio.dc.html", section: "academics", parent: { label: "Academics", href: "Academics.dc.html" },
     eyebrow: "Academics · Carnegie Mellon", title: "Computational Biology", lede: "Carnegie Mellon University.",
     desc: "Computational biology coursework at Carnegie Mellon. The training behind the CellAtlas GBM project.",
-    intro: "Computational biology at Carnegie Mellon. This is the training that makes the glioblastoma work possible: biology asked in a language a computer can actually answer.",
+    intro: "I did the Pre-College Program in Computational Biology at Carnegie Mellon in summer 2026. The CellAtlas GBM project comes out of it.",
     media: [
       {
         "title": "Four weeks, five people",
         "body": [
-          "An intensive, selective program with sessions in coding, laboratory work, research and algorithm development, with professors and teaching assistants around for the parts a five-person team could not work out alone."
+          "The program was intensive and selective. It had sessions in coding, laboratory work, research and algorithm development. Professors and teaching assistants helped our five-person team with what we could not work out alone."
         ],
         "slots": [
           "cmu-lab",
@@ -935,7 +934,7 @@ const PAGES = [
       {
         "title": "The final project",
         "body": [
-          "Does cell-type composition, estimated by deconvolving bulk RNA-seq across 153 TCGA-GBM samples, say anything about a patient's prognosis on its own terms, not just as a stand-in for tumour grade? My part was validation: proving whether the numbers the rest of the pipeline produced could be trusted.",
+          "Does cell-type composition, estimated by deconvolving bulk RNA-seq across 153 TCGA-GBM samples, say anything about a patient's prognosis on its own terms, not just as a stand-in for tumor grade? My part was validation. I checked whether the numbers the rest of the pipeline produced could be trusted.",
           "We were finalists in the final project presentation."
         ],
         "slots": [
@@ -946,7 +945,7 @@ const PAGES = [
       {
         "title": "Why it matters to me",
         "body": [
-          "Medicine is increasingly a data problem, and I would rather be able to write the analysis than wait for someone else to run it. The certificate says Pre-College Program in Computational Biology, summer 2026."
+          "I want to be able to write the analysis myself instead of waiting for someone else to run it. This is my certificate for the Pre-College Program in Computational Biology, summer 2026."
         ],
         "slots": [
           "gbm-4",
@@ -995,36 +994,36 @@ const PAGES = [
   /* ---------------------------------------------------------- research ---- */
   {
     file: "Research-CellAtlas.dc.html", section: "research", parent: { label: "Research & projects", href: "Research.dc.html" },
-    eyebrow: "Research · Computational biology", title: "CellAtlas GBM", lede: "Estimating a brain tumour's cellular makeup from cheap data, and rigorously testing whether to believe it.",
+    eyebrow: "Research · Computational biology", title: "CellAtlas GBM", lede: "Estimating a brain tumor's cellular makeup from cheap data, and rigorously testing whether to believe it.",
     desc: "A five-person team's glioblastoma deconvolution pipeline. My part was proving whether the numbers could be trusted.",
-    intro: "A tumour sample is never pure cancer. It is cancer cells, immune cells, blood-vessel cells and normal brain tissue, blended into one signal by bulk RNA sequencing, like a smoothie: you can taste the blend, but not see the fruit that went into it. Single-cell sequencing can see the fruit, but it is expensive and unavailable for most patients.",
+    intro: "A tumor sample is never pure cancer. It is cancer cells, immune cells, blood-vessel cells and normal brain tissue, blended into one signal by bulk RNA sequencing, like a smoothie: you can taste the blend, but not see the fruit that went into it. Single-cell sequencing can see the fruit, but it is expensive and unavailable for most patients.",
     link: { href: "https://cellatlasgbm.vercel.app/", label: "Open CellAtlas GBM" },
     stepsEyebrow: "What I built", stepsTitle: "Five checks on whether to believe the numbers",
     steps: [
       ["Donor-split integrity", "A leakage test by mutation: deliberately corrupt every held-out donor's data, rebuild the reference, and confirm nothing changes, rather than trusting a comment that says the test set was never touched. I also built the accuracy scorer itself, MAE, RMSE, signed bias, Spearman and Pearson correlation, validated against synthetic fixtures before trusting it on real predictions."],
       ["Sample and barcode audit", "TCGA identifiers encode real biology: tissue site, patient, sample type. I audited the whole cohort against those rules, no duplicate patients, no mismatched sample types, which closed a gate several downstream analyses depended on."],
       ["A frozen data contract", "Exactly seven cell types, non-negative, summing to 100 per patient, enforced in code. An unexpected column gets rejected, not silently dropped, which is what let five people work in parallel without quietly drifting out of sync with each other's assumptions."],
-      ["Orthogonal validation", "The most important check in the project: does the RNA-based estimate agree with a measurement that never touched RNA at all? I compared inferred tumour fraction against DNA-derived tumour purity, and inferred immune fraction against methylation-derived leukocyte fraction, with bootstrap confidence intervals and correction for multiple comparisons."],
+      ["Orthogonal validation", "The most important check in the project: does the RNA-based estimate agree with a measurement that never touched RNA at all? I compared inferred tumor fraction against DNA-derived tumor purity, and inferred immune fraction against methylation-derived leukocyte fraction, with bootstrap confidence intervals and correction for multiple comparisons."],
       ["Reference-free TME scoring", "The current phase: running MCP-counter and ESTIMATE, marker-based methods entirely independent of the deconvolution math, to see which composition columns deserve less trust. The T-cell, NK-cell and B-cell columns failed held-out validation and are reported as diagnostic only, not confident biological claims."]
     ],
     media: [
       {
         "title": "From a broad question to one we could test",
         "body": [
-          "The five of us began with the tumour microenvironment, the neighbourhood of stromal and immune cells that helps a glioblastoma resist chemotherapy. Over several checkpoints we narrowed it to something we could execute and defend."
+          "The five of us began with the tumor microenvironment, the neighborhood of stromal and immune cells that helps a glioblastoma resist chemotherapy. Over several checkpoints we narrowed it to something we could execute and defend."
         ],
         "points": [
           [
             "The question",
-            "Can the cell-type makeup of a tumour, estimated from cheap bulk RNA-seq, say anything about survival?"
+            "Can the cell-type makeup of a tumor, estimated from cheap bulk RNA-seq, say anything about survival?"
           ],
           [
             "The data",
-            "153 TCGA-GBM tumours from public bulk RNA-seq."
+            "153 TCGA-GBM tumors from public bulk RNA-seq."
           ],
           [
             "Seven cell types",
-            "Tumour, macrophage/microglia, T cell, NK cell, B cell, endothelial, oligodendrocyte."
+            "Tumor, macrophage/microglia, T cell, NK cell, B cell, endothelial, oligodendrocyte."
           ],
           [
             "My part",
@@ -1064,7 +1063,7 @@ const PAGES = [
           ],
           [
             "An independent check",
-            "The RNA-based tumour purity correlated with a DNA-based measurement at ρ = 0.76. That check never touched RNA at all."
+            "The RNA-based tumor purity correlated with a DNA-based measurement at ρ = 0.76. That check never touched RNA at all."
           ],
           [
             "A null result",
@@ -1082,12 +1081,12 @@ const PAGES = [
       {
         "title": "What I took from it",
         "body": [
-          "A metric that is easy to optimise, like reconstruction error, is not evidence of correctness. Validation has to come from a measurement that could have proven us wrong.",
+          "A metric that is easy to optimize, like reconstruction error, is not evidence of correctness. Validation has to come from a measurement that could have proven us wrong.",
           "Freezing a schema before looking at results, and reporting a well-supported null, is the kind of thinking I want to carry into medicine, where believing a plausible number costs more than a lower grade."
         ]
       }
     ],
-    facts: [["Team", "Five people, Carnegie Mellon, summer 2026"], ["My role", "Validation, benchmarking, quality control"], ["Cohort", "153 TCGA-GBM tumours"], ["Validation", "ρ = 0.76 vs. an independent, DNA-based measurement"], ["Prognosis", "ΔC-index = +0.001, a reported null result"]],
+    facts: [["Team", "Five people, Carnegie Mellon, summer 2026"], ["My role", "Validation, benchmarking, quality control"], ["Cohort", "153 TCGA-GBM tumors"], ["Validation", "ρ = 0.76 vs. an independent, DNA-based measurement"], ["Prognosis", "ΔC-index = +0.001, a reported null result"]],
     hero: "gbm-2",
     slots: [
       { key: "gbm-1", ratio: "3 / 4", label: "Presenting the null result to the cohort" },
@@ -1167,7 +1166,7 @@ const PAGES = [
           ],
           [
             "No interpreter",
-            "Families arrive from mountain communities where neighbouring villages speak mutually unintelligible languages."
+            "Families arrive from mountain communities where neighboring villages speak mutually unintelligible languages."
           ],
           [
             "A prescription that stays behind",
@@ -1178,7 +1177,7 @@ const PAGES = [
       {
         "title": "A transfer problem, not a knowledge problem",
         "body": [
-          "The doctor already knows what the family should do. The national medicine catalogue is public. The research exists. In every case the information is real and does not reach the person who needs it at the moment they need it. That gap is what SanaSanita is built into."
+          "The doctor already knows what the family should do. The national medicine catalog is public. The research exists. In every case the information is real and does not reach the person who needs it at the moment they need it. That gap is what SanaSanita is built into."
         ]
       },
       {
@@ -1214,7 +1213,7 @@ const PAGES = [
         "title": "Built for a house, not a clinic",
         "body": [
           "What the family leaves with is pictures first. Foods and household triggers are tapped to mark, and anything left unmarked is understood to be allowed.",
-          "Medicines are chosen against the national catalogue by clave, using the same fields as the paper prescription. The app builds the schedule from what the doctor entered. It does not calculate the dose, and when something is out of stock it says so rather than proposing a different drug."
+          "Medicines are chosen against the national catalog by clave, using the same fields as the paper prescription. The app builds the schedule from what the doctor entered. It does not calculate the dose, and when something is out of stock it says so rather than proposing a different drug."
         ],
         "slots": [
           "app-pictograms",
@@ -1274,7 +1273,7 @@ const PAGES = [
       {
         "title": "From a book drive to a research paper",
         "body": [
-          "By May 2024 there was a La Casita club at school, and its first move that fall was a book drive for the Venezuelan children's library the centre runs in Arima. Once the books were collected it was clear the drive was advertising the crisis, not teaching me about it.",
+          "By May 2024 there was a La Casita club at school, and its first move that fall was a book drive for the Venezuelan children's library the center runs in Arima. Once the books were collected it was clear the drive was advertising the crisis, not teaching me about it.",
           "So my father and I talked it through and the product changed: a full research paper on why Venezuelans were leaving and what happened to them once they arrived. My supervisor's one condition was that every interview question had to be open-ended."
         ],
         "slots": [
@@ -1293,7 +1292,7 @@ const PAGES = [
           ],
           [
             "A Venezuelan doctor",
-            "now cleaning houses because Trinidad will not recognise her degree."
+            "now cleaning houses because Trinidad will not recognize her degree."
           ],
           [
             "Andreina Briceño Ventura-Brown",
@@ -1332,7 +1331,7 @@ const PAGES = [
           ],
           [
             "Communication",
-            "4, the honest mark for publishing late and rushing the final read-through"
+            "4, because I published late and rushed the final read-through"
           ]
         ]
       },
@@ -1484,7 +1483,7 @@ const PAGES = [
           ],
           [
             "Extract",
-            "Each included study went into a standardised evidence matrix: design, population, sample size, exposure biomarker, methylation method, epigenetic clock, effect estimate, confidence interval, confounders, strengths and limitations."
+            "Each included study went into a standardized evidence matrix: design, population, sample size, exposure biomarker, methylation method, epigenetic clock, effect estimate, confidence interval, confounders, strengths and limitations."
           ],
           [
             "Synthesise",
@@ -1796,12 +1795,12 @@ const PAGES = [
     file: "Leadership-HOSA.dc.html", section: "leadership", parent: { label: "Leadership & service", href: "Leadership.dc.html" },
     eyebrow: "Leadership · Founder & President", title: "HOSA", lede: "Future Health Professionals. Perkiomen chapter.",
     desc: "Founded and leads Perkiomen's HOSA chapter, Future Health Professionals.",
-    intro: "I founded Perkiomen's HOSA chapter because the school did not have one. HOSA, Future Health Professionals, is the national organisation for students heading into healthcare, and its absence meant anyone interested had nowhere to put that interest.",
+    intro: "I started Perkiomen's HOSA chapter because the school did not have one. HOSA, Future Health Professionals, is the national organization for students going into healthcare.",
     media: [
       {
         "title": "Starting it",
         "body": [
-          "Founding it meant the usual unglamorous work: a charter, an advisor, a room, and enough people in that room to make it real. I founded the chapter in February 2026 and have been its president ever since."
+          "Starting it meant a charter, an advisor, a room and enough people to fill it. I founded the chapter in February 2026 and I have been its president ever since."
         ]
       },
       {
@@ -1835,13 +1834,13 @@ const PAGES = [
       {
         "title": "Where it goes",
         "body": [
-          "What we collected goes to nonprofits in Pennsylvania. We are collaborating with organisations such as Cutloose Cares to donate what the school raised, and with local stores that support our school."
+          "What we collected goes to nonprofits in Pennsylvania. We are working with organizations such as Cutloose Cares to donate what the school raised, and with local stores that support our school."
         ]
       },
       {
         "title": "Volleyball and bracelets",
         "body": [
-          "The chapter also ran a volleyball tournament with La Casa Latina for Childhood Cancer Awareness Month, on a Friday night at the Hollenbach Athletic Center, raising money for Alex's Lemonade Stand Foundation. We sold cancer bracelets as well, and more tournaments are planned, to give back to the people the money is for."
+          "The chapter also ran a volleyball tournament with La Casa Latina for Childhood Cancer Awareness Month. It was on a Friday night at the Hollenbach Athletic Center, and the money went to Alex's Lemonade Stand Foundation. We sold cancer bracelets as well. More tournaments are planned."
         ],
         "slots": [
           "hosa-4"
@@ -1850,7 +1849,7 @@ const PAGES = [
       {
         "title": "At the table",
         "body": [
-          "HOSA's recruitment table in the dining hall: a posted sign, surgical tools in their sterile packs, and a model of the human torso to open up and explain. Teaching with a real model is the quickest way to get a student curious about medicine.",
+          "HOSA's table in the dining hall, with a sign, surgical tools in their sterile packs and a model of the human torso to open up and explain.",
           "The volleyball tournament, with a basket of cancer-awareness bracelets by the court, was held in the gym a few weeks later."
         ],
         "slots": [
@@ -1867,7 +1866,7 @@ const PAGES = [
         "gallery": true
       }
     ],
-    facts: [["Role", "Founder & President"], ["Since", "February 2026, as founder and president"], ["Drive", "1,000+ points, about 300+ items"], ["Organisation", "HOSA"], ["School", "Perkiomen"]],
+    facts: [["Role", "Founder & President"], ["Since", "February 2026, as founder and president"], ["Drive", "1,000+ points, about 300+ items"], ["Organization", "HOSA"], ["School", "Perkiomen"]],
     hero: "hosa-1",
     slots: [
       { key: "hosa-1", ratio: "3 / 4", label: "Addressing the room at a school event" },
@@ -1883,8 +1882,8 @@ const PAGES = [
     file: "Leadership-MUN.dc.html", section: "leadership", parent: { label: "Leadership & service", href: "Leadership.dc.html" },
     eyebrow: "Leadership · Delegate", title: "Model UN", lede: "Representing a country that is not mine.",
     desc: "Model UN delegate at Perkiomen School. Verbal Commendation at the 2025 Princeton Model United Nations Conference, and Eagle MUNC.",
-    intro: "Model UN at Perkiomen means being handed a country, a committee and a problem, and arguing the case as that country would, whatever you think yourself.",
-    body: ["At the 2025 Princeton Model United Nations Conference I represented Nigeria in SPECPOL, the Special Political and Decolonization Committee, for Perkiomen School, and was given a Verbal Commendation by the secretaries-general. I also attended Eagle MUNC. GVMUN, where I directed the press corps, is the other side of the same activity."],
+    intro: "In Model UN you are given a country, a committee and a problem. You argue the case as that country would, whatever you think yourself.",
+    body: ["At the 2025 Princeton Model United Nations Conference I represented Nigeria in SPECPOL, the Special Political and Decolonization Committee, for Perkiomen School. The secretaries-general gave me a Verbal Commendation. I also went to Eagle MUNC. At GVMUN I direct the journalism team, which is the other side of Model UN."],
     awards: {
       title: "Recognition",
       lede: "",
@@ -1906,13 +1905,13 @@ const PAGES = [
     file: "Leadership-GVMUN.dc.html", section: "leadership", parent: { label: "Leadership & service", href: "Leadership.dc.html" },
     eyebrow: "Leadership · Director of Journalism", title: "GVMUN", lede: "Global Virtual Model United Nations. Six articles on world issues, published to its newsletter.",
     desc: "Director of Journalism at GVMUN, running the press corps for the conference.",
-    intro: "Director of Journalism for the Global Virtual Model United Nations. Most delegates argue a country's position; the press corps has to describe every position fairly and fast enough to publish while the committee is still sitting.",
+    intro: "I am Director of Journalism for the Global Virtual Model United Nations. Most delegates argue one country's position. The press corps describes all of them.",
     media: [
       {
         "title": "The newsroom",
         "body": [
-          "Model UN taught me to defend a case that is not my own. Running the newsroom taught me the harder version: describing every case in the room accurately, including the ones I disagreed with.",
-          "From March to August 2026 I worked as GVMUN's journalism intern, which meant writing for deadlines, writing for readers who were not in the room, and keeping up with what was actually happening in the world. Since September 2026 I have been the Journalism Director, managing the newsroom's articles."
+          "Model UN taught me to argue a case that is not my own. The newsroom is the other side. I describe every case in the room accurately, including the ones I disagree with.",
+          "From March to August 2026 I was GVMUN's journalism intern. I wrote to deadlines for readers who were not in the room. Since September 2026 I have been the Journalism Director, and I manage the newsroom's articles."
         ]
       },
       {
@@ -1946,20 +1945,20 @@ const PAGES = [
       {
         "title": "The one closest to my own work",
         "body": [
-          "The article on AI-based clinical trials is the one I keep coming back to. It asks whether a faster, cheaper way to test drugs reaches the regions that need it most, or only the ones that already have the infrastructure. That is the same question behind SanaSanita and my time in a public hospital in Veracruz."
+          "The article on AI-based clinical trials is the one closest to my own work. It asks whether a faster, cheaper way to test drugs reaches the regions that need it most, or only the ones that already have the infrastructure. SanaSanita and my time at a public hospital in Veracruz ask the same question."
         ]
       },
       {
         "title": "What it gave me",
         "body": [
-          "Publishing under a deadline taught me to write clearly and manage my time. Covering current events week after week gave me a far better grasp of international relations, and a habit I now use in research: say what the evidence supports, and no more."
+          "Publishing under a deadline taught me to write clearly and manage my time. Covering current events week after week taught me a lot about international relations. I now bring one habit into my research: say what the evidence supports, and no more."
         ]
       }
     ],
     readers: [
       {
         "kicker": "The articles",
-        "heading": "Read all six, top to bottom",
+        "heading": "The six articles",
         "intro": "Pick an article on the left and scroll. Each opens as the original pages, and you can open the PDF in a new tab.",
         "items": [
           {
@@ -2019,18 +2018,18 @@ const PAGES = [
       { key: "gvmun-1", ratio: "1173 / 470", label: "The top of one of my articles in GVMUN's newsletter" },
       { key: "gvmun-2", ratio: "4 / 3", label: "The press corps" }
     ],
-    next: { title: "Next: Student Council / Senate", lede: "Representing the room you are sitting in.", href: "Leadership-StudentCouncil.dc.html", label: "Go to student government" }
+    next: { title: "Next: Student Council / Senate", lede: "Elected at ISPS and at Perkiomen.", href: "Leadership-StudentCouncil.dc.html", label: "Go to student government" }
   },
   {
     file: "Leadership-StudentCouncil.dc.html", section: "leadership", parent: { label: "Leadership & service", href: "Leadership.dc.html" },
     eyebrow: "Leadership · Student government", title: "Student Council / Senate", lede: "Elected to represent classmates at ISPS, and at Perkiomen.",
     desc: "Student Council at the International School of Port of Spain, and student government at Perkiomen School.",
-    intro: "Student government is the least glamorous kind of leadership and the one that taught me the most. Nobody is impressed by it, the wins are small and procedural, and the job is almost entirely listening to people complain and then working out which complaints are actually solvable.",
+    intro: "I have been in student government at two schools. Most of the job is listening to what people want fixed and working out what we can fix.",
     media: [
       {
         "title": "At ISPS",
         "body": [
-          "I was Middle School Student Council Secretary, and in tenth grade I was my homeroom's representative. The council was the room where it became obvious, by November of that first term back, that people needed help returning to in-person school, not just better assemblies. That is where Stronger Together came from."
+          "I was Middle School Student Council Secretary, and in tenth grade I was my homeroom's representative. Stronger Together grew out of the council, when we saw that people needed help returning to in-person school."
         ],
         "points": [
           [
@@ -2064,7 +2063,7 @@ const PAGES = [
       {
         "title": "At Perkiomen",
         "body": [
-          "At Perkiomen I am President of the Class of 2027 and sit on Student Senate, and I am a dorm proctor. Different school, same job: listen, then work out which problems are actually solvable."
+          "At Perkiomen I am President of the Class of 2027, I sit on Student Senate and I am a dorm proctor."
         ],
         "points": [
           [
@@ -2083,9 +2082,9 @@ const PAGES = [
         "slots": ["stuco-bell", "stuco-chalk"]
       },
       {
-        "title": "The throughline",
+        "title": "Why I take these on",
         "body": [
-          "Founding HOSA and directing the GVMUN newsroom are the same instinct, scaled up: notice the gap, then take responsibility for filling it rather than waiting for someone else to."
+          "I started HOSA and I direct the GVMUN newsroom for the same reason. I saw something missing and took it on instead of waiting."
         ]
       }
     ],
@@ -2104,11 +2103,11 @@ const PAGES = [
   },
   {
     file: "Leadership-Shadowing.dc.html", section: "leadership", parent: { label: "Leadership & service", href: "Leadership.dc.html" },
-    eyebrow: "Leadership · Clinical", title: "Hospital Shadowing", lede: "Watching how care actually gets delivered.",
+    eyebrow: "Leadership · Clinical", title: "Hospital Shadowing", lede: "Eleven days at a public pediatric hospital in Veracruz.",
     desc: "Hospital shadowing. Observing clinical care first-hand.",
-    intro: "Shadowing is the part of a medical interest that cannot be read about. You can learn the science from a textbook; you cannot learn what a doctor does in the ninety seconds after delivering bad news.",
+    intro: "I spent eleven days shadowing at a public pediatric hospital in Veracruz, Mexico, in the summer of 2026.",
     body: [
-      "Sixty-plus hours of it, across eleven days, came at the Torre Pediátrica of the Hospital de Alta Especialidad de Veracruz (HAEV), a public hospital under Mexico's IMSS-Bienestar system, in the summer of 2026. I split the time between pediatric surgery consultations and operating rooms, an allergy and immunology consultory, and morning rounds with the surgical team."
+      "I shadowed at the Torre Pediátrica of the Hospital de Alta Especialidad de Veracruz (HAEV), a public hospital under Mexico's IMSS-Bienestar system. That was more than sixty hours over eleven days. I split my time between pediatric surgery consultations and operating rooms, an allergy and immunology consultory, and morning rounds with the surgical team."
     ],
     facts: [["Type", "Clinical observation"], ["Where", "Torre Pediátrica, HAEV, Veracruz"], ["Hours", "60+, over eleven days"], ["System", "IMSS-Bienestar, public"]],
     media: [
@@ -2116,21 +2115,21 @@ const PAGES = [
         slots: ["sana-field-surgery"],
         title: "Nine days in the operating room",
         body: [
-          "That monitor is a laparoscope's view mid-procedure, one of a run that over nine days included an appendectomy on a four-year-old, a laparoscopic gallbladder removal on a six-year-old, a circumcision on a nine-year-old who had lived with untreated pain for years because no one had told his family it could be fixed, and the staged reduction of a newborn's omphalocele, improvised with colloid dressings and elastic bands because the equipment the procedure usually calls for was not in the building."
+          "That monitor shows a laparoscope's view mid-procedure. Over nine days I watched an appendectomy on a four-year-old, a laparoscopic gallbladder removal on a six-year-old, a circumcision on a nine-year-old who had lived with untreated pain for years because no one had told his family it could be fixed, and the staged reduction of a newborn's omphalocele. The team improvised that one with colloid dressings and elastic bands because the equipment the procedure usually calls for was not in the building."
         ]
       },
       {
         slots: ["sana-field-rounds"],
         title: "Morning rounds",
         body: [
-          "Every morning began the same way, before anyone touched a patient: a physician presenting the overnight admissions and the day's planned cases to the residents and students on the team. The habit stuck with me. A diagnosis that lives only in one person's head is not much safer than one that was never made."
+          "Every morning started with a physician presenting the overnight admissions and the day's planned cases to the residents and students on the team."
         ]
       },
       {
         slots: ["sana-field-teaching"],
         title: "The case that stayed with me",
         body: [
-          "Reading an ultrasound alongside the team, for a young girl with facial asymmetry and distinctive skin findings, her presentation cross-referenced against her mother's nearly identical features, pointing to a genetic condition with fewer than 300 confirmed cases worldwide, undiagnosed in the family for a lifetime."
+          "I read an ultrasound with the team for a young girl with facial asymmetry and distinctive skin findings. Her presentation, cross-referenced against her mother's nearly identical features, pointed to a genetic condition with fewer than 300 confirmed cases worldwide. It had gone undiagnosed in the family for a lifetime."
         ]
       },
       {
@@ -2143,21 +2142,21 @@ const PAGES = [
         slots: ["hosp-mri"],
         title: "Reading the images",
         body: [
-          "Imaging was part of almost every case: an MRI cholangiogram of the biliary tree on the radiology workstation, an ultrasound talked through slowly on the classroom screen. Learning to find the structure that matters in a grey, grainy picture is a skill the textbooks only hint at."
+          "Imaging was part of almost every case. I saw an MRI cholangiogram of the biliary tree on the radiology workstation, and an ultrasound talked through slowly on the classroom screen."
         ]
       },
       {
         slots: ["hosp-talk"],
         title: "Teaching sessions",
         body: [
-          "Attending physicians gave short lectures to the residents and students between cases. One of them took apart the textbook picture of appendicitis: in the published series he showed, about half of children do not present with the classic signs, which is exactly why it gets missed."
+          "Attending physicians gave short lectures to the residents and students between cases. One of them showed a published series in which about half of the children with appendicitis did not present with the classic signs."
         ]
       },
       {
         slots: ["hosp-mural", "hosp-facade"],
         title: "The hospital itself",
         body: [
-          "The Hospital Regional de Veracruz mural, painted in 2004, shows a physician holding a family in open hands. The building outside carries the city's coat of arms. Neither is incidental. This is the hospital the community has leaned on since 1952."
+          "The mural at the Hospital Regional de Veracruz was painted in 2004. It shows a physician holding a family in open hands. The building outside carries the city's coat of arms. The hospital has served the community since 1952."
         ]
       }
     ],
@@ -2178,7 +2177,7 @@ const PAGES = [
     file: "Leadership-Volunteering.dc.html", section: "leadership", parent: { label: "Leadership & service", href: "Leadership.dc.html" },
     eyebrow: "Leadership · Service", title: "Volunteering", lede: "Community work, in and out of school.",
     desc: "Volunteering and community service work.",
-    intro: "The service work that sits outside any club structure. The hours that do not come with a title attached.",
+    intro: "Service work that is not part of a club.",
     media: [
       {
         "title": "Be a Friend Project",
@@ -2195,7 +2194,7 @@ const PAGES = [
       {
         "title": "Out in the community",
         "body": [
-          "The rest is the work that does not come with a title: a river clean-up, a water station at a race, and bingo with residents at a care home."
+          "The rest: a river clean-up, a water station at a race, and bingo with residents at a care home."
         ],
         "slots": [
           "vol-1",
@@ -2218,8 +2217,8 @@ const PAGES = [
     file: "Leadership-Perkiomenite.dc.html", section: "leadership", parent: { label: "Leadership & service", href: "Leadership.dc.html" },
     eyebrow: "Leadership · Co-Editor-in-Chief", title: "The Perkiomenite", lede: "Perkiomen's student newspaper, est. 1892.",
     desc: "Co-Editor-in-Chief of The Perkiomenite, Perkiomen School's student newspaper, and the author of its guide to campus clubs.",
-    intro: "Co-Editor-in-Chief of The Perkiomenite. The September 2026 issue, Vol. VII, No. 1, was the first of the year and the first one I led. Editing is a different skill from writing: most of the job is asking someone else's draft what it is actually trying to say, and then helping it say that.",
-    body: ["It pairs with GVMUN more than it looks like it should. Both are about describing something accurately under a deadline, for readers who were not in the room."],
+    intro: "I am Co-Editor-in-Chief of The Perkiomenite. The September 2026 issue, Vol. VII, No. 1, was the first of the year and the first one I led.",
+    body: ["The paper and GVMUN are alike. Both mean describing something accurately under a deadline for readers who were not there."],
     media: [
       {
         "title": "The paper",
@@ -2240,7 +2239,7 @@ const PAGES = [
       {
         "title": "My article: “A Brief Summary of Clubs on Campus”",
         "body": [
-          "I write for the paper as well as lead it. A couple of weeks after the Perkiomen Club Fair, I wrote the guide for anyone who missed it: what each club does and what it has actually done, so a new student can find somewhere to belong."
+          "I write for the paper as well as lead it. A couple of weeks after the Perkiomen Club Fair, I wrote a guide for anyone who missed it. It covers what each club does and what it has done, so a new student can find a club to join."
         ],
         "points": [
           [
@@ -2327,35 +2326,34 @@ const PAGES = [
         "gallery": true
       }
     ],
-    tbd: "Other pieces you have written or edited, and the section you edit.",
     facts: [["Role", "Co-Editor-in-Chief"], ["Paper", "The Perkiomenite, est. 1892"], ["Latest issue", "Vol. VII, No. 1, September 2026"]],
     slots: [
       { key: "perkmt-masthead", ratio: "1445 / 406", label: "The Perkiomenite masthead, Vol. VII, No. 1, September 2026" },
       { key: "perkmt-clubs", ratio: "1434 / 965", label: "My article in The Perkiomenite" },
       { key: "perkmt-staff", ratio: "1600 / 1344", label: "From the “About The Perkiomenite” feature, September 2026" }
     ],
-    next: { title: "Activities", lede: "Music, water, weight, road.", href: "Activities.dc.html", label: "See the activities" }
+    next: { title: "Activities", lede: "Swimming, lifting, running and music.", href: "Activities.dc.html", label: "See the activities" }
   },
   /* ------------------------------------------------------------ drums ---- */
   {
     file: "Drums.dc.html", section: "drums", kind: "landing",
-    eyebrow: "Music & Drums", title: "A kit, a pan, a piano and a voice", lede: "Drums at the centre since I was eleven, and a growing circle of instruments around them.",
+    eyebrow: "Music & Drums", title: "A kit, a pan, a piano and a voice", lede: "I have played drums since I was eleven, and a few other instruments since.",
     desc: "Music & Drums: drumming from SonoArte in Panama through the ISPS process journals, school musicals and the MYP e-Portfolio to the Perkiomen rock band, plus glockenspiel, piano, steel pan and voice.",
-    intro: "Every school I joined had a room with a kit in it. That is how I met people. I started on drums in Panama at eleven and kept going through three countries, and the circle widened: the glockenspiel, the piano, the Trinidadian steel pan and, at Perkiomen, my own voice with the rock band. Almost everything on these pages comes from the process journals I kept in music class at ISPS between Grade 8 and Grade 10.",
+    intro: "I started drums in Panama at eleven and kept playing through three countries. I have also played the glockenspiel, the piano and the Trinidadian steel pan, and at Perkiomen I sing with the rock band. Most of these pages come from the process journals I kept in music class at ISPS between Grade 8 and Grade 10.",
     cards: [
       { eyebrow: "Panama · Trinidad", title: "SonoArte", href: "Drums-SonoArte.dc.html", body: "Where it started, in pandemic Panama, and carried on online from Trinidad." },
       { eyebrow: "Instruments", title: "Beyond the kit", href: "Drums-Instruments.dc.html", body: "Glockenspiel, piano, the Trinidadian steel pan, the mixing desk, and voice." },
       { eyebrow: "ISPS", title: "AP Vybz", href: "Drums-APVybz.dc.html", body: "Vice-president and drummer of the school's music organization." },
       { eyebrow: "ISPS · Grades 8 to 10", title: "School Musicals", href: "Drums-Musicals.dc.html", body: "Beauty and the Beast, Legally Blonde and Mamma Mia!: three pits, three years." },
       { eyebrow: "Grade 10", title: "MYP e-Portfolio", href: "Drums-MYPPortfolio.dc.html", body: "An EDM genre study and “Take on Me” on drums, with both tasks to read in full." },
-      { eyebrow: "Perkiomen", title: "Rock band", href: "Drums-Rockband.dc.html", body: "Drums and vocals in the newest room." }
+      { eyebrow: "Perkiomen", title: "Rock band", href: "Drums-Rockband.dc.html", body: "Drums and vocals at Perkiomen." }
     ],
     stepsEyebrow: "Growth",
-    stepsTitle: "Three grades, one trajectory",
+    stepsTitle: "How it grew",
     steps: [
-      ["Grade 8 · Learning the kit properly", "My Instrument and Me: “Sunday Bloody Sunday” by U2, four and a half pages of sheet music, a retake on the summative and my first lessons in tuning an acoustic kit. Then Instrumental Communities: teaching two classmates the beat of “As It Was” and drumming in the Beauty and the Beast pit."],
+      ["Grade 8 · Learning the kit", "My Instrument and Me: “Sunday Bloody Sunday” by U2, four and a half pages of sheet music, a retake on the summative and my first lessons in tuning an acoustic kit. Then Instrumental Communities: teaching two classmates the beat of “As It Was” and drumming in the Beauty and the Beast pit."],
       ["Grade 9 · Beyond the kit", "Glockenspiel for the school song, drums on “Waka Waka” at International Day, a unit at the mixing desk, my first time on a tenor steel pan for visitors from Alaska, and five drum pieces plus piano in Legally Blonde."],
-      ["Grade 10 · Under pressure", "The school song on piano, an 8 out of 8 on “Upside Down”, 29 out of 30 on the theory test, the “Take on Me” e-Portfolio pushed toward 186 BPM, and Mamma Mia!: eleven pieces prepared, two on stage. Then the ISPS Staff Band, playing “School’s Out” to close the year."],
+      ["Grade 10 · Exams and shows", "The school song on piano, an 8 out of 8 on “Upside Down”, 29 out of 30 on the theory test, the “Take on Me” e-Portfolio pushed toward 186 BPM, and Mamma Mia!: eleven pieces prepared, two on stage. Then the ISPS Staff Band, playing “School's Out” to close the year."],
       ["Perkiomen · Now", "The rock band, on drums and now on vocals too: “De música ligera” by Soda Stereo."]
     ],
     quote: { text: "I believe that this quarter is the start of my full dedication to drumming.", by: "Process journal, Grade 8" },
@@ -2363,7 +2361,7 @@ const PAGES = [
     slots: [
       { key: "drums-hero", ratio: "1170 / 1556", label: "Behind the kit" }
     ],
-    next: {"title": "The rest of what I do", "lede": "Water, weight and road.", "href": "Activities.dc.html", "label": "See the activities"}
+    next: {"title": "The rest of what I do", "lede": "Swimming, lifting and running.", "href": "Activities.dc.html", "label": "See the activities"}
   },
   {
     file: "Drums-SonoArte.dc.html", section: "drums", parent: { label: "Music & Drums", href: "Drums.dc.html" },
@@ -2400,7 +2398,7 @@ const PAGES = [
       {
         "title": "Then Trinidad",
         "body": [
-          "When we moved to Port of Spain in August 2021 the lessons did not stop. I kept taking SonoArte online from Trinidad, so the kit stayed part of the week through a move that changed everything else about it. By Grade 8 I was drumming about four hours a week, between class, an after-school lesson on Mondays and Thursdays, and practice at home."
+          "When we moved to Port of Spain in August 2021 I kept taking SonoArte lessons online from Trinidad. By Grade 8 I was drumming about four hours a week, between class, an after-school lesson on Mondays and Thursdays, and practice at home."
         ],
         "points": [
           [
@@ -2420,14 +2418,14 @@ const PAGES = [
       {
         "title": "Two kits",
         "body": [
-          "I own an electric kit at home, so volume has never been a problem there: I can turn it down and practise at any hour. The school's acoustic kit is a different instrument. In Grade 8 I had to learn to hit more softly so my classmates could hear their own parts, and to tune the drums with a key without breaking anything. In a Grade 8 group evaluation I was marked down for playing too loud, which I put down to years on a kit with a volume knob."
+          "I own an electric kit at home, so volume has never been a problem there. I can turn it down and practice at any hour. The school's acoustic kit is a different instrument. In Grade 8 I had to learn to hit more softly so my classmates could hear their own parts, and to tune the drums with a key without breaking anything. In a Grade 8 group evaluation I was marked down for playing too loud, which I put down to years on a kit with a volume knob."
         ],
         "slots": ["music-15"]
       },
       {
         "title": "Why it stuck",
         "body": [
-          "It became the thing I do to think. A new country takes a while to feel like yours, but a rhythm that you practised in the last one is still yours on the first day."
+          "Drums are the one activity I have kept in every country since Panama."
         ]
       }
     ],
@@ -2442,7 +2440,7 @@ const PAGES = [
     file: "Drums-Instruments.dc.html", section: "drums", parent: { label: "Music & Drums", href: "Drums.dc.html" },
     eyebrow: "Music & Drums · Stage two", title: "Beyond the kit", lede: "Glockenspiel, piano, the steel pan, a mixing desk, and now my voice.",
     desc: "The other instruments I play besides drums (glockenspiel, piano, the Trinidadian steel pan and voice), and the audio engineering unit that put me behind the mixing desk.",
-    intro: "A drummer is a percussionist, and percussion has a lot of relatives. At ISPS my music teachers kept handing me an instrument I had never touched and asking what I would do with it. Each one changed how I play the kit.",
+    intro: "Besides the kit, I played the glockenspiel, the piano and the steel pan in music class at ISPS. At Perkiomen I sing with the rock band.",
     media: [
       {
         "title": "Glockenspiel",
@@ -2507,7 +2505,7 @@ const PAGES = [
       {
         "title": "Behind the mixing desk",
         "body": [
-          "Not every music class was about playing. In Grade 9 the Sound Off! unit asked how communication can reach an audience in different ways, and the answer was audio engineering. For a few weeks the person next to the drum kit was the person at the board."
+          "Not every music class was about playing. In Grade 9 the Sound Off! unit asked how communication can reach an audience in different ways, and the answer was audio engineering. For a few weeks I worked the board instead of the kit."
         ],
         "points": [
           [
@@ -2535,7 +2533,7 @@ const PAGES = [
       {
         "title": "Voice",
         "body": [
-          "I never sang at ISPS. At Perkiomen I have sung with the rock band: “De música ligera” by Soda Stereo, in Spanish. The kit is no longer the only thing I do on stage, and it is a different muscle. In Grade 9, while we prepared Legally Blonde, our class covered what vocalists need from a band: speak-singing, clear enunciation, steady intonation and listening to the players around them. For years I was the one keeping time for the singers."
+          "I never sang at ISPS. At Perkiomen I sing with the rock band: “De música ligera” by Soda Stereo, in Spanish. The kit is no longer the only thing I do on stage, and singing uses different muscles. In Grade 9, while we prepared Legally Blonde, our class covered what vocalists need from a band: speak-singing, clear enunciation, steady intonation and listening to the players around them. For years I was the one keeping time for the singers."
         ],
         "points": [
           [
@@ -2612,7 +2610,7 @@ const PAGES = [
       {
         "title": "What came next",
         "body": [
-          "The plan was more performances, each with better quality, and auditions, so that the people on stage were talented and passionate about being there."
+          "The plan was more performances of better quality, and auditions, so the people on stage were talented and wanted to be there."
         ],
         "slots": [
           "isps-10"
@@ -2626,9 +2624,9 @@ const PAGES = [
         "slots": ["isps-23", "isps-24"]
       },
       {
-        "title": "“School’s Out” with the ISPS Staff Band",
+        "title": "“School's Out” with the ISPS Staff Band",
         "body": [
-          "The year ended on a stage too. At the All-School End-of-Year Assembly on June 27, 2025, the ISPS Staff Band, which the school's own post describes as “featuring Grade 10 student Santiago”, rocked everyone into the summer break with a crowd-favourite: Alice Cooper's “School's Out”. I was on the drums, in a school polo covered in handwritten last-day messages, and the song closed the 2024–2025 school year."
+          "The year ended on a stage too. At the All-School End-of-Year Assembly on June 27, 2025, the ISPS Staff Band played Alice Cooper's “School's Out” to start the summer break. The school's own post describes the band as “featuring Grade 10 student Santiago”. I was on the drums, in a school polo covered in handwritten last-day messages. The song closed the 2024 to 2025 school year."
         ],
         "points": [
           ["The band", "The ISPS Staff Band, featuring me on drums."],
@@ -2653,12 +2651,12 @@ const PAGES = [
     file: "Drums-Musicals.dc.html", section: "drums", parent: { label: "Music & Drums", href: "Drums.dc.html" },
     eyebrow: "Music & Drums · Stage four", title: "ISPS School Musicals", lede: "Beauty and the Beast, Legally Blonde and Mamma Mia!: three pits, three years.",
     desc: "Playing drums, piano and glockenspiel in the pit for three ISPS school musicals: Beauty and the Beast (2023), Legally Blonde (2024) and Mamma Mia! (2025).",
-    intro: "Every year the ISPS music class plays the pit for the school musical. I played in three of them, and each asked something different of a drummer. The journals I kept for each unit are where this page comes from.",
+    intro: "Every year the ISPS music class plays the pit for the school musical. I played in three of them. This page comes from the journals I kept for each unit.",
     media: [
       {
         "title": "Beauty and the Beast · Grade 8 · May 2023",
         "body": [
-          "The earliest show in my journals. We had about a month to learn the drum parts, which I practised alongside the class song “As It Was”. It taught me to split my time between a group piece and a show with an audience."
+          "The earliest show in my journals. We had about a month to learn the drum parts, which I practiced alongside the class song “As It Was”. It taught me to split my time between a group piece and a show with an audience."
         ],
         "points": [
           [
@@ -2674,7 +2672,7 @@ const PAGES = [
       {
         "title": "Legally Blonde · Grade 9 · June 2024",
         "body": [
-          "The official song list gave me five drum pieces and one piano part with a backing track. The 10th graders asked me to drum their number, “Whipped into Shape”, which I took as an honour. My fellow drummer and I split the other drum parts so we both got to play, and shared one kit through the rehearsals."
+          "The official song list gave me five drum pieces and one piano part with a backing track. The 10th graders asked me to drum their number, “Whipped into Shape”, which I took as an honor. My fellow drummer and I split the other drum parts so we both got to play, and shared one kit through the rehearsals."
         ],
         "points": [
           [
@@ -2731,7 +2729,7 @@ const PAGES = [
       {
         "title": "What the three have in common",
         "body": [
-          "In a band the drummer sets the groove. In a musical the groove belongs to the score, the singers and the people on stage, and the drummer's job is to keep time for all of them. Over three years that moved from playing by ear to playing from a sheet, from many parts to the two I could be trusted with, and from working alone to working with a pit."
+          "In a band the drummer sets the groove. In a musical the groove belongs to the score and the singers, and the drummer keeps time for all of them. Over three years I went from playing by ear to playing from a sheet, and from many parts to the two I was trusted with."
         ]
       }
     ],
@@ -2794,7 +2792,7 @@ const PAGES = [
           ],
           [
             "Weeks 4 and 5",
-            "Raised the speed by 0.05 to 0.1 each lesson up to ×1.1, which is nearly 186 BPM. I practised on the school acoustic kit and an electric kit at home."
+            "Raised the speed by 0.05 to 0.1 each lesson up to ×1.1, which is nearly 186 BPM. I practiced on the school acoustic kit and an electric kit at home."
           ],
           [
             "Week 6",
@@ -2821,7 +2819,7 @@ const PAGES = [
     readers: [
       {
         "kicker": "Read it here",
-        "heading": "The e-Portfolio, top to bottom",
+        "heading": "The e-Portfolio",
         "intro": "Both tasks and the bibliography exactly as I submitted them. Pick one and scroll. The PDFs open in a new tab as well.",
         "items": [
           {
@@ -2877,7 +2875,7 @@ const PAGES = [
       {
         "title": "At the kit",
         "body": [
-          "The kit is also where I think. It is the same instrument I started on in Panama, and the same habits: learn it by ear, then clean it up from the sheet, then play it faster than feels sensible."
+          "It is the same instrument I started on in Panama. I still learn a song by ear first, then clean it up from the sheet."
         ],
         "slots": [
           "music-8",
@@ -2887,14 +2885,14 @@ const PAGES = [
       {
         "title": "Under the lights",
         "body": [
-          "The same habits on a different kit: a white shirt, orange drums and a wash of purple light."
+          "A different kit: a white shirt, orange drums and purple light."
         ],
         "slots": ["music-9"]
       },
       {
         "title": "The Halloween concert",
         "body": [
-          "The Perk Rock Band Concert was a Halloween show: Friday, October 30, at KEHS Hall. Doors opened at 7:30 pm and Thriller began at 8, with, in the poster's words, performance, snacks and rock."
+          "The Perk Rock Band Concert was a Halloween show on Friday, October 30, at KEHS Hall. Doors opened at 7:30 pm and Thriller began at 8. The poster promised performance, snacks and rock."
         ],
         "points": [
           ["When", "Friday, October 30."],
@@ -2911,7 +2909,7 @@ const PAGES = [
       {
         "title": "And the mic",
         "body": [
-          "Singing is new. At a Perkiomen show I came out from behind the kit and sang “De música ligera” by Soda Stereo, in Spanish, my first language. It is a different muscle, but not a different job: be in time, be heard, and make the people around you sound better. Years of keeping time for singers taught me what they need from the band, and now I get to be the one who needs it."
+          "Singing is new. At a Perkiomen show I came out from behind the kit and sang “De música ligera” by Soda Stereo, in Spanish, my first language. Years of keeping time for singers taught me what they need from the band. Now I am the one who needs it."
         ],
         "points": [
           ["The song", "“De música ligera”, Soda Stereo."],
@@ -2920,9 +2918,9 @@ const PAGES = [
         "slots": ["music-13"]
       },
       {
-        "title": "The thread",
+        "title": "Six stages",
         "body": [
-          "From SonoArte to a rock band is six rooms in three countries. Every school I joined had a room with a kit in it, and the kit is how I met people."
+          "From SonoArte to the rock band, it has been six stages in three countries."
         ]
       }
     ],
@@ -2939,19 +2937,19 @@ const PAGES = [
       { key: "music-6", ratio: "1500 / 1335", label: "The view from the throne" },
       { key: "music-5", ratio: "1400 / 933", label: "Rehearsal on the Perkiomen stage" }
     ],
-    next: {"title": "The rest of what I do", "lede": "Water, weight and road.", "href": "Activities.dc.html", "label": "See the activities"}
+    next: {"title": "The rest of what I do", "lede": "Swimming, lifting and running.", "href": "Activities.dc.html", "label": "See the activities"}
   },
   /* -------------------------------------------------------- activities ---- */
   {
     file: "Activities-Swimming.dc.html", section: "activities", parent: { label: "Activities", href: "Activities.dc.html" },
     eyebrow: "Activities · Varsity", title: "Swimming", lede: "Perkiomen School varsity, and a Most Improved award.",
     desc: "Varsity swimming at Perkiomen School, including the 2025–2026 Boys Swimming Team MIP award.",
-    intro: "Varsity swimming at Perkiomen. Morning sets, meets, and the part of the day that keeps the rest of it in order.",
+    intro: "I swim varsity at Perkiomen.",
     media: [
       {
         "title": "Most Improved",
         "body": [
-          "The award I am proudest of is Most Improved, Varsity Boys Swimming, which is a strange thing to say out loud. It means I started behind. But it is the only award that measures the slope rather than the intercept, and the slope is the part I actually control."
+          "I won the Most Improved award on the Varsity Boys Swimming team for the 2025 to 2026 season."
         ],
         "points": [
           [
@@ -2985,12 +2983,12 @@ const PAGES = [
     file: "Activities-Weightlifting.dc.html", section: "activities", parent: { label: "Activities", href: "Activities.dc.html" },
     eyebrow: "Activities · Olympic lifting", title: "Weightlifting", lede: "Snatch and clean & jerk, programmed year-round.",
     desc: "Olympic weightlifting. Snatch and clean & jerk, trained year-round.",
-    intro: "I started lifting because I wanted to be stronger. It turned into the clearest lesson I have in patience: nothing here can be rushed, and the programme only works if you run it for months.",
+    intro: "I started lifting in August 2024. It taught me patience. Nothing here can be rushed, and a program only works if you run it for months.",
     media: [
       {
         "title": "Technique before weight",
         "body": [
-          "Olympic lifting is unforgiving about technique. You cannot muscle a bad snatch. The lift simply fails, in front of everyone, which is a useful thing to get comfortable with."
+          "Olympic lifting depends on technique. You cannot muscle a bad snatch, and the lift fails."
         ],
         "slots": [
           "lift-1"
@@ -3029,7 +3027,7 @@ const PAGES = [
       {
         "title": "Progress",
         "body": [
-          "Three photos from different years: a hiking trail, a 15K in Trinidad, and a curl in the gym. The lifting is part of a longer pattern of training for things that take months."
+          "Three photos from different years: a hiking trail, a 15K in Trinidad, and a curl in the gym."
         ],
         "slots": [
           "lift-5"
@@ -3065,8 +3063,8 @@ const PAGES = [
   {
     file: "Activities-Running.dc.html", section: "activities", parent: { label: "Activities", href: "Activities.dc.html" },
     eyebrow: "Activities · Road racing", title: "Running", lede: "The RBC Race for the Kids 15K, three years running, and years of 5Ks across Trinidad.",
-    desc: "Road racing in Trinidad. The RBC Race for the Kids 15K three years running, G2G and Scotiabank 5Ks, and running to actually see a place.",
-    intro: "Running started as training for other sports and became its own thing. I like it for a reason that has nothing to do with racing: it is the cheapest way I know to actually see a place, on foot, at the pace a place is meant to be seen at.",
+    desc: "Road racing in Trinidad. The RBC Race for the Kids 15K three years running, G2G and Scotiabank 5Ks, and running as a way to see a place.",
+    intro: "Running started as training for other sports and became its own thing. I like it because it is a cheap way to see a place on foot.",
     media: [
       {
         "title": "The RBC Race for the Kids",
@@ -3126,7 +3124,7 @@ const PAGES = [
       {
         "title": "Why I still run",
         "body": [
-          "It is training, the plainest way there is to teach a body to keep going past where it wants to stop. And it is still the cheapest way to actually see a place, long after the people who flew in for a week have gone home."
+          "Running is training for other things, and it is still how I see a place. I ran in Trinidad, and I run in Pennsylvania now."
         ]
       }
     ],
@@ -3149,45 +3147,62 @@ const PAGES = [
     file: "Curiosities-Literature.dc.html", section: "curiosities", parent: { label: "Curiosities", href: "Curiosities.dc.html" },
     eyebrow: "Curiosities · Reading", title: "Literature", lede: "Long series, read in order, usually late.",
     desc: "Reading. Manga, long series, and whatever is currently open.",
-    intro: "Mostly manga, mostly long series, mostly read in order and mostly late at night. Long-form serialised storytelling is its own discipline: keeping a thread coherent across hundreds of chapters is a harder problem than most single novels attempt.",
-    body: ["Reading in three languages also means noticing how differently the same idea lands depending on which one it arrives in, which is roughly the same skill six countries taught me."],
-    tbd: "What you are reading right now, and the series that mattered most. Send these and this page gets a proper shelf.",
-    facts: [["Mostly", "Manga · long series"], ["Languages", "Spanish · English · French"], ["Currently reading", TBD]],
+    intro: "I read mostly manga, mostly long series, usually in order and usually late at night.",
+    facts: [["Mostly", "Manga · long series"], ["Languages", "Spanish · English · French"]],
     slots: [
-      { key: "lit-1", ratio: "1600 / 1200", label: "Inside the Phillips Exeter Academy library" },
-      { key: "lit-2", ratio: "1 / 1", label: "Currently reading" }
+      { key: "lit-1", ratio: "1600 / 1200", label: "Inside the Phillips Exeter Academy library" }
     ],
-    next: { title: "Next: Music", lede: "What I listen to, as opposed to what I play.", href: "Curiosities-Music.dc.html", label: "Go to music" }
+    next: { title: "Next: Music", lede: "Songs I know well.", href: "Curiosities-Music.dc.html", label: "Go to music" }
   },
   {
     file: "Curiosities-Music.dc.html", section: "curiosities", parent: { label: "Curiosities", href: "Curiosities.dc.html" },
-    eyebrow: "Curiosities · Listening", title: "Music", lede: "What I listen to, as opposed to what I play.",
-    desc: "Listening. The music six countries left behind, separate from the drumming.",
-    intro: "This is the listening half. The playing half lives under Activities: SonoArte, Mamma Mia! at ISPS, the Perkiomen rock band. This page is about what is actually in my ears the rest of the time.",
-    body: ["Moving every few years does something specific to a music taste: you end up with a library that is a map. Reggaeton and banda from Monterrey, vallenato from Bogotá, soca and calypso from Port of Spain, and whatever the rock band was covering that term.", "It is the least deliberate thing on this site. Nothing here was chosen to be interesting. It is just what stuck from each place."],
-    tbd: "Your current rotation, the artists that matter most, and a Spotify link if you want one embedded. Send these and this page gets a real shelf.",
-    facts: [["From", "Mexico · Colombia · Trinidad · US"], ["Also plays", "Drums and more, see Music & Drums"], ["On repeat", TBD]],
-    slots: [
-      { key: "music-listen-1", ratio: "1125 / 1500", label: "Earbuds in, after a run" },
-      { key: "music-listen-2", ratio: "1 / 1", label: "Records, headphones, a playlist" }
+    eyebrow: "Curiosities · Songs", title: "Music", lede: "The songs I know best, from playing them.",
+    desc: "Songs from my music class, the ISPS Staff Band and the Perkiomen rock band.",
+    intro: "This page is about songs. The playing itself is in Music & Drums. These are the songs I know best, because I played or studied them.",
+    media: [
+      {
+        "title": "From music class",
+        "body": [
+          "These come from my music journals and my e-Portfolio at ISPS."
+        ],
+        "points": [
+          ["“Sunday Bloody Sunday”, U2", "My Grade 8 instrument piece, with four and a half pages of sheet music."],
+          ["“As It Was”", "I taught the beat to two classmates in Grade 8."],
+          ["“Waka Waka”", "Played at International Day, and again with the visitors from Alaska."],
+          ["“Your Love”, Frankie Knuckles", "House at 118 BPM. It is one of the two songs in my EDM study."],
+          ["“Take on Me”, a-ha", "My e-Portfolio piece, pushed toward 186 BPM."]
+        ],
+        "slots": ["music-listen-1"]
+      },
+      {
+        "title": "On stage",
+        "points": [
+          ["“School's Out”, Alice Cooper", "With the ISPS Staff Band at the end-of-year assembly, June 27, 2025."],
+          ["“De música ligera”, Soda Stereo", "With the Perkiomen rock band, in Spanish. I sing it."]
+        ]
+      }
     ],
-    next: { title: "Next: Video games", lede: "Co-op, strategy, and whatever the group is playing.", href: "Curiosities-Videogames.dc.html", label: "Go to video games" }
+    facts: [["Songs", "U2 · a-ha · Soda Stereo · Alice Cooper"], ["Also plays", "Drums and more, see Music & Drums"]],
+    slots: [
+      { key: "music-listen-1", ratio: "1125 / 1500", label: "Earbuds in, after a run" }
+    ],
+    next: { title: "Next: Video games", lede: "Platinum trophies, Yakuza and Dark Souls.", href: "Curiosities-Videogames.dc.html", label: "Go to video games" }
   },
   {
     file: "Curiosities-Videogames.dc.html", section: "curiosities", parent: { label: "Curiosities", href: "Curiosities.dc.html" },
-    eyebrow: "Curiosities · Games", title: "Video games", lede: "I do not just play a game. I finish it: every trophy, to the last one.",
+    eyebrow: "Curiosities · Games", title: "Video games", lede: "I finish games. Every trophy, to the last one.",
     desc: "Video games, played to completion: three platinum trophies, and a love of the Yakuza games, hack and slash, and Dark Souls.",
-    intro: "I am a collector, not a tourist. Most people play a game, reach the credits and walk away. I want everything in it: every trophy, the whole list ticked. Yakuza, hack and slash and Dark Souls are where that shows.",
+    intro: "I like to finish a game completely, down to the last trophy. Yakuza, hack and slash and Dark Souls are where that shows.",
     media: [
       {
-        "title": "A collector, not a tourist",
+        "title": "Finishing games",
         "body": [
-          "The credits are not the end of a game for me. The part I love is going back for everything that is left, until the list is done. Playing a game and going away leaves most of it unseen, and I would rather see all of it."
+          "The credits are not the end of a game for me. I go back for everything that is left, until the list is done."
         ],
         "points": [
           ["Finish, then keep going", "The ending is where the collecting starts."],
           ["Every trophy", "A platinum means the whole list is done, with nothing skipped."],
-          ["Why it suits me", "It rewards patience, repetition and not stopping at good enough."]
+          ["Why it suits me", "It rewards patience and repetition."]
         ]
       },
       {
@@ -3240,25 +3255,20 @@ const PAGES = [
         ]
       },
       {
-        "title": "What it says about me",
+        "title": "The same habit",
         "body": [
-          "Wanting the whole list is the same instinct as the rest of this site: patience, repetition, and not stopping at good enough. It is the attitude behind a lift programme run for months, a result checked until it holds, or a streak kept for a year. I would rather own a game completely than visit it."
+          "Wanting the whole list is the same way I train and study. I keep going until it is done: a lift program run for months, a result checked until it holds, a Duolingo streak kept for a year."
         ]
       },
       {
         "title": "The light in the grass",
         "body": [
-          "Not every screenshot I keep is about a trophy. Some are just the light: a low sun over a field of tall grass, a full moon behind clouds, a straw-hat avatar standing in the middle of it. Games are the only place I have ever taken a photograph of a sunset from below the grass."
+          "Not every screenshot I keep is about a trophy. Some are just the light: a low sun over a field of tall grass, a full moon behind clouds, a straw-hat avatar standing in the middle of it."
         ],
         "slots": ["games-rb-1", "games-rb-2", "games-rb-3", "games-rb-4", "games-rb-5"],
         "gallery": true
       },
-      {
-        "title": "Why games matter",
-        "body": [
-          "When you leave a country, a shared server is often the last thing you still have in common with the people you left. Several friendships from Panama and Trinidad are still alive largely because of a standing lobby and a bad time-zone overlap."
-        ]
-      },
+
       {
         "title": "Screens",
         "slots": [
@@ -3269,7 +3279,7 @@ const PAGES = [
         "gallery": true
       }
     ],
-    facts: [["Style", "Collector, not just a player"], ["Favourites", "Yakuza · hack and slash · Dark Souls"], ["Platinums", "3"], ["Trophies earned", "140 across the three"], ["Also", "Co-op · strategy"]],
+    facts: [["Style", "Finishing games to 100%"], ["Favorites", "Yakuza · hack and slash · Dark Souls"], ["Platinums", "3"], ["Trophies earned", "140 across the three"]],
     slots: [
       { key: "games-1", ratio: "4 / 3", label: "Dark Souls" },
       { key: "games-2", ratio: "3 / 4", label: "Dark Souls, with Solaire" },
@@ -3471,7 +3481,7 @@ ${p.cards.map((c) => `    <x-import component-from-global-scope="${NS}.Card" int
      the end. The grid was the same on every page and read as an afterthought.
 
      Group sizes and the treatment of each group come from a hash of the file name,
-     so a page always lays out the same way but neighbouring pages do not match. */
+     so a page always lays out the same way but neighboring pages do not match. */
   const seedOf = (str) => { let h = 0; for (const ch of str) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h; };
   const seed = seedOf(p.file);
 
