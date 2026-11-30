@@ -22,15 +22,15 @@ add('Me', 'Me', [
  ('me-dog', 'Carrying the dog'), ('us-fifteen', 'Fifteen years ago'), ('perk-smile', 'Happy in the blazer and tie'), ('me-sky', 'Sweat, sky and earbuds, after a run')])
 add('Music', 'Music', [
  ('music-tent3', 'On the drums, concentrating, under a tent on the ISPS lawn'), ('music-tent1', 'The kit under the tent, seen from the stage'), ('music-tent2', 'From behind the kit, mid-song'),
- ('music-staffband', 'On the drums with the ISPS Staff Band, “School’s Out”, June 2025'), ('music-staffband2', 'Looking across the stage mid-song, ISPS end-of-year assembly'),
- ('music-pit1', 'In the pit, seen from above'), ('music-pit2', 'Mid-fill, the sheet music beside me'), ('music-ekit', 'The electric kit at home'),
- ('music-sing1', 'Singing “De música ligera” by Soda Stereo'), ('music-sing2', 'Mid-jump, the band behind me'),
+ ('music-staffband', 'On the drums with the ISPS Staff Band, “School’s Out”, June 2025'),
+ ('music-pit1', 'In the pit, seen from above'), ('music-ekit', 'The electric kit at home'),
+ ('music-sing1', 'Singing “De música ligera” by Soda Stereo'),
  ('music-prock', 'Drumming under the tent in a PRock shirt'), ('music-stagefist', 'Fists up on stage, the lights behind'),
  ('music-redkit', 'Selfie from behind the kit, the band in front'), ('music-purple', 'Another night at the kit, under purple light'),
  ('music-prock2', 'Locked in on the hi-hat'), ('music-pov', 'The view from the throne'), ('music-drums', 'Behind the kit'),
  ('music-electric', 'On the electric kit at home, headphones on'), ('music-band', 'The band before the set'),
  ('music-stage', 'Rehearsal on the Perkiomen stage'), ('music-flyer', 'The Perk Rock Band Concert poster, Friday October 30'),
- ('eport-kits', "Two kits: the school's acoustic kit and the electric kit at home"), ('eport-perform', 'The e-Portfolio rehearsal performance'),
+ ('eport-perform', 'The e-Portfolio rehearsal performance'),
  ('isps-apvybz2', 'AP Vybz members performing and rehearsing'), ('isps-apvybz', 'AP Vybz, the school music organization')])
 add('Places', 'Mexico', [('kid-pirate', 'Dressed up as a pirate'), ('mx-halloween', 'Halloween in Monterrey, as a zombie'),
  ('mx-church', 'Inside a church in Mexico')])
@@ -74,14 +74,14 @@ add('Leadership', 'Student Council', [('stuco-room', 'Between sessions at the NA
 add('Leadership', 'Model UN', [('mun-eagle', 'At Eagle MUNC')])
 add('Leadership', 'Volunteering', [('vol-river', 'Pulling a tire out of the river on a clean-up day'), ('vol-bingo', 'Bingo with residents at a care home'),
  ('vol-water', 'Running a water station at a race')])
-add('Leadership', 'Hospital', [('hosp-or', 'Watching a procedure from the operating table'), ('hosp-mirror', 'Between cases, scrubs and mask'),
+add('Leadership', 'Hospital', [
  ('hosp-facade', 'The hospital facade'), ('hosp-mural', 'The Hospital Regional de Veracruz mural'), ('hosp-patient', 'A young patient and her surgeon'),
- ('hosp-talk', 'A teaching session on appendicitis presentation'), ('hosp-ultrasound', 'Walking through an ultrasound with the residents'),
- ('hosp-mri', 'MRI cholangiogram on the radiology workstation'), ('shadow-1', 'In the operating room at HAEV'), ('shadow-2', 'Between cases, summer 2026')])
+ ('hosp-talk', 'A teaching session on appendicitis presentation'),
+ ('hosp-mri', 'MRI cholangiogram on the radiology workstation'), ('shadow-1', 'In the operating room at HAEV'),])
 add('Research', 'SanaSanita', [('sana-field-rounds', 'Morning case presentation'), ('sana-field-surgery', 'Laparoscopic view, mid-procedure'),
  ('sana-field-teaching', 'Reading an ultrasound with the team')])
 add('Research', 'Venezuela paper', [('vz-2', 'Presenting the work at the Personal Project Exhibition'), ('vz-exhibit', 'Explaining the project at the Personal Project Exhibition'),
- ('vz-board', 'The Personal Project display board')])
+])
 add('Sport', 'Swimming', [('swim-blocks', 'On the starting block'), ('swim-mip', 'The 2025–2026 Boys Swimming Team MIP plaque')])
 add('Sport', 'Weightlifting', [('lift-squat', 'Back squats'), ('lift-mirror', 'Between sets in the gym'), ('lift-tank', 'A pump in the school gym'),
  ('lift-blue', 'In the Perkiomen weight room, paw print on the wall'),

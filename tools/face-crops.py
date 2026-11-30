@@ -33,7 +33,6 @@ HERO = [
   ('cmu-lobby','cmu-lobby',.44,.25,.33,(180,117)),
   ('hosa-mic','hosa-mic',.575,.225,.26,(135,180)),
   ('hosp-or','hosp-or',.26,.36,.45,(135,180)),
-  ('hosp-mirror','hosp-mirror',.66,.19,.40,(135,180)),
   ('vol-river','vol-river',.46,.32,.22,(165,180)),
   ('me-dog','me-dog',.50,.20,.34,(135,180)),
   ('kid-vest','co-vest',.51,.22,.50,(180,157)),

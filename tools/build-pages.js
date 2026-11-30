@@ -549,7 +549,6 @@ const PAGES = [
           "Design was one of the classes I kept coming back to, with a Most Dedicated Designer award in Grade 7, a web design Certificate of Excellence in Grade 8 and Academic Excellence in Design I in Grade 9. It was also the one where the work was physical: measuring plywood, marking cuts and running a circular saw, with goggles on."
         ],
         "slots": [
-          "isps-16",
           "isps-17"
         ]
       },
@@ -687,7 +686,6 @@ const PAGES = [
       { key: "isps-13", ratio: "576 / 800", label: "The Mr. Jeffries Memorial Award plaque: for loyalty and dedication to the ISPS community, 2022–2023" },
       { key: "isps-14", ratio: "900 / 1200", label: "The Mr. Jeffries Memorial Award board at ISPS, with my 2023 entry (other winners' names blurred)" },
       { key: "isps-15", ratio: "848 / 480", label: "Shaking hands on stage at an ISPS awards ceremony" },
-      { key: "isps-16", ratio: "975 / 1300", label: "Measuring plywood in the design workshop" },
       { key: "isps-17", ratio: "975 / 1300", label: "Cutting with a circular saw in the design workshop" },
       { key: "isps-18", ratio: "848 / 480", label: "Out in front on a group run in Port of Spain" },
       { key: "isps-22", ratio: "1602 / 1666", label: "Shell Shock, our World War I class project: a trench diorama" },
@@ -2136,14 +2134,13 @@ const PAGES = [
         ]
       },
       {
-        slots: ["hosp-or"],
         title: "In the room",
         body: [
           "Most of the eleven days were spent a step behind the surgical team, watching, handing over what was asked for and keeping out of the way."
         ]
       },
       {
-        slots: ["hosp-mri", "hosp-ultrasound"],
+        slots: ["hosp-mri"],
         title: "Reading the images",
         body: [
           "Imaging was part of almost every case: an MRI cholangiogram of the biliary tree on the radiology workstation, an ultrasound talked through slowly on the classroom screen. Learning to find the structure that matters in a grey, grainy picture is a skill the textbooks only hint at."
@@ -2162,13 +2159,6 @@ const PAGES = [
         body: [
           "The Hospital Regional de Veracruz mural, painted in 2004, shows a physician holding a family in open hands. The building outside carries the city's coat of arms. Neither is incidental. This is the hospital the community has leaned on since 1952."
         ]
-      },
-      {
-        slots: ["shadow-2"],
-        title: "Showing up",
-        body: [
-          "It is also where the language question stops being theoretical. Some families arrive from mountain communities where neighboring villages speak mutually unintelligible languages, and the hospital has no interpreters on staff. Being the person who can explain something in Spanish there is not a résumé line. It is the difference between a family understanding what is happening and not."
-        ]
       }
     ],
     slots: [
@@ -2176,11 +2166,7 @@ const PAGES = [
       { key: "sana-field-surgery", ratio: "1798 / 2400", label: "Laparoscopic view, mid-procedure" },
       { key: "sana-field-rounds", ratio: "2400 / 1790", label: "Morning case presentation" },
       { key: "sana-field-teaching", ratio: "3 / 4", label: "Reading an ultrasound with the team" },
-      { key: "shadow-2", ratio: "3 / 4", label: "Between cases, summer 2026" },
-      { key: "hosp-or", ratio: "3 / 4", label: "Watching a procedure from the operating table" },
-      { key: "hosp-mirror", ratio: "3 / 4", label: "Between cases, scrubs and mask" },
       { key: "hosp-mri", ratio: "3 / 2", label: "MRI cholangiogram on the radiology workstation" },
-      { key: "hosp-ultrasound", ratio: "4 / 3", label: "Walking through an ultrasound with the residents" },
       { key: "hosp-talk", ratio: "4 / 3", label: "A teaching session on appendicitis presentation" },
       { key: "hosp-patient", ratio: "3 / 4", label: "A young patient and her surgeon" },
       { key: "hosp-mural", ratio: "3 / 4", label: "The Hospital Regional de Veracruz mural" },
@@ -2565,12 +2551,11 @@ const PAGES = [
             "What a singer needs from the band, learned in the Legally Blonde unit."
           ]
         ],
-        "slots": ["music-13", "music-14"]
+        "slots": ["music-14"]
       }
     ],
     facts: [["Instruments", "Glockenspiel, piano, steel pan, voice"], ["Started on", "Drums, at eleven"], ["As a child", "Violin and piano"]],
     slots: [
-      { key: "music-13", ratio: "960 / 540", label: "Singing “De música ligera” by Soda Stereo at Perkiomen" },
       { key: "music-14", ratio: "960 / 540", label: "Mid-jump, the band behind me" },
       { key: "instruments-hero", ratio: "1280 / 800", label: "Glockenspiel, piano, steel pan and voice" }
     ],
@@ -2650,7 +2635,7 @@ const PAGES = [
           ["The song", "“School's Out”, Alice Cooper."],
           ["The day", "The All-School End-of-Year Assembly, June 27, 2025."]
         ],
-        "slots": ["isps-20", "isps-21"]
+        "slots": ["isps-20"]
       }
     ],
     facts: [["Role", "Vice-president and drummer"], ["School", "ISPS"], ["Performances", "Three, January to April, plus the end-of-year assembly"]],
@@ -2660,8 +2645,7 @@ const PAGES = [
       { key: "isps-23", ratio: "1500 / 1498", label: "On the drums, concentrating, at a set under a tent on the ISPS lawn" },
       { key: "isps-24", ratio: "510 / 700", label: "The kit under the tent, seen from the stage" },
       { key: "isps-25", ratio: "418 / 500", label: "From behind the kit, mid-song" },
-      { key: "isps-20", ratio: "1600 / 1481", label: "On the drums with the ISPS Staff Band at the end-of-year assembly, June 2025" },
-      { key: "isps-21", ratio: "1500 / 1409", label: "Looking across the stage mid-song" }
+      { key: "isps-20", ratio: "1600 / 1481", label: "On the drums with the ISPS Staff Band at the end-of-year assembly, June 2025" }
     ],
     next: {"title": "Next: ISPS School Musicals", "lede": "Three productions in three years.", "href": "Drums-Musicals.dc.html", "label": "Go to the musicals"}
   },
@@ -2741,8 +2725,7 @@ const PAGES = [
           "A drummer's-eye view: the kit, the sheet music on the stand and the rest of the pit around me, under purple light."
         ],
         "slots": [
-          "music-16",
-          "music-17"
+          "music-16"
         ]
       },
       {
@@ -2755,7 +2738,6 @@ const PAGES = [
     facts: [["Shows", "Beauty and the Beast, Legally Blonde, Mamma Mia!"], ["Years", "2023, 2024, 2025"], ["Instruments", "Drums, piano"]],
     slots: [
       { key: "music-16", ratio: "848 / 478", label: "In the pit, seen from above" },
-      { key: "music-17", ratio: "848 / 478", label: "Mid-fill, the sheet music beside me" },
       { key: "musicals-hero", ratio: "1280 / 800", label: "Three school musicals: Beauty and the Beast, Legally Blonde, Mamma Mia!" }
     ],
     next: {"title": "Next: MYP e-Portfolio", "lede": "Grade 10.", "href": "Drums-MYPPortfolio.dc.html", "label": "Go to the e-Portfolio"}
@@ -2935,7 +2917,7 @@ const PAGES = [
           ["The song", "“De música ligera”, Soda Stereo."],
           ["The language", "Spanish."]
         ],
-        "slots": ["music-13", "music-14"]
+        "slots": ["music-13"]
       },
       {
         "title": "The thread",
@@ -2951,7 +2933,6 @@ const PAGES = [
       { key: "music-11", ratio: "1050 / 1400", label: "Fists up on stage, the lights behind" },
       { key: "music-12", ratio: "1600 / 1200", label: "Selfie from behind the kit, the band in front" },
       { key: "music-13", ratio: "960 / 540", label: "Singing “De música ligera” by Soda Stereo, the band behind me" },
-      { key: "music-14", ratio: "960 / 540", label: "Mid-jump, the band behind me" },
       { key: "music-8", ratio: "800 / 1200", label: "Locked in on the hi-hat" },
       { key: "music-9", ratio: "800 / 1200", label: "Another night at the kit, under purple light" },
       { key: "music-2", ratio: "1600 / 1200", label: "The band before the set" },
@@ -3187,7 +3168,7 @@ const PAGES = [
     tbd: "Your current rotation, the artists that matter most, and a Spotify link if you want one embedded. Send these and this page gets a real shelf.",
     facts: [["From", "Mexico · Colombia · Trinidad · US"], ["Also plays", "Drums and more, see Music & Drums"], ["On repeat", TBD]],
     slots: [
-      { key: "music-listen-1", ratio: "960 / 1280", label: "On the electric kit at home, headphones on" },
+      { key: "music-listen-1", ratio: "1125 / 1500", label: "Earbuds in, after a run" },
       { key: "music-listen-2", ratio: "1 / 1", label: "Records, headphones, a playlist" }
     ],
     next: { title: "Next: Video games", lede: "Co-op, strategy, and whatever the group is playing.", href: "Curiosities-Videogames.dc.html", label: "Go to video games" }
