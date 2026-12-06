@@ -606,8 +606,8 @@ const PAGES = [
           { label: "Consistent Effort", detail: "Integrated Math II" }
         ]},
         { title: "Grade 10 · 2024–25", items: [
-          { label: "Personal Project Award", detail: "The MYP capstone. A self-directed project carried end to end." },
-          { label: "MYP Bilingual Diploma", detail: "Awarded for completing the Middle Years Programme in two languages." },
+          { label: "Personal Project Award", detail: "For my Personal Project, the MYP capstone." },
+          { label: "MYP Bilingual Diploma", detail: "For completing the Middle Years Programme in English and Spanish." },
           { label: "Academic Excellence", detail: "English 10 · Individuals & Societies · Pre-Calculus · Physics 2 · Music 2" },
           { label: "Most Consistent Effort", detail: "Chemistry" }
         ]},
@@ -3303,7 +3303,7 @@ const PAGES = [
 function renderFacts(facts) {
   if (!facts || !facts.length) return "";
   return `
-  <div data-stagger="1" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--sa-space-5);margin-top:var(--sa-space-10)">
+  <div class="sa-facts" data-stagger="1" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--sa-space-5);margin-top:var(--sa-space-10)">
 ${facts.map(([k, v]) => `    <div style="border-top:1px solid var(--sa-border-hairline);padding-top:var(--sa-space-3)">
       <div style="font:var(--sa-type-eyebrow);letter-spacing:var(--sa-tracking-eyebrow);text-transform:uppercase;color:var(--sa-text-muted)">${esc(k)}</div>
       <div style="font:var(--sa-type-body);color:var(--sa-text-primary);margin-top:4px">${esc(v)}</div>
