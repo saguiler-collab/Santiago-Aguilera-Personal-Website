@@ -281,14 +281,14 @@
    "fh": 1300
   },
   {
-   "file": "hosa-volleyball",
-   "caption": "The HOSA volleyball tournament, with the cancer-awareness bracelets",
+   "file": "hosa-talk",
+   "caption": "Guest speakers explaining what athletic trainers do",
    "tag": "HOSA",
    "cat": "Leadership",
-   "w": 440,
-   "h": 587,
-   "fw": 1125,
-   "fh": 1500
+   "w": 560,
+   "h": 420,
+   "fw": 1230,
+   "fh": 922
   },
   {
    "file": "lift-mirror",
@@ -361,14 +361,14 @@
    "fh": 1666
   },
   {
-   "file": "stuco-room",
-   "caption": "Between sessions at the NASSP conference in Chicago, January 2025",
-   "tag": "Student Council",
+   "file": "hosa-volleyball",
+   "caption": "The HOSA volleyball tournament, with the cancer-awareness bracelets",
+   "tag": "HOSA",
    "cat": "Leadership",
-   "w": 560,
-   "h": 420,
-   "fw": 1600,
-   "fh": 1200
+   "w": 440,
+   "h": 587,
+   "fw": 1125,
+   "fh": 1500
   },
   {
    "file": "lift-tank",
@@ -441,14 +441,14 @@
    "fh": 264
   },
   {
-   "file": "mun-eagle",
-   "caption": "At Eagle MUNC",
-   "tag": "Model UN",
+   "file": "stuco-room",
+   "caption": "Between sessions at the NASSP conference in Chicago, January 2025",
+   "tag": "Student Council",
    "cat": "Leadership",
-   "w": 440,
-   "h": 532,
-   "fw": 988,
-   "fh": 1194
+   "w": 560,
+   "h": 420,
+   "fw": 1600,
+   "fh": 1200
   },
   {
    "file": "lift-blue",
@@ -511,14 +511,14 @@
    "fh": 300
   },
   {
-   "file": "vol-river",
-   "caption": "Pulling a tire out of the river on a clean-up day",
-   "tag": "Volunteering",
+   "file": "mun-eagle",
+   "caption": "At Eagle MUNC",
+   "tag": "Model UN",
    "cat": "Leadership",
    "w": 440,
-   "h": 481,
-   "fw": 1464,
-   "fh": 1600
+   "h": 532,
+   "fw": 988,
+   "fh": 1194
   },
   {
    "file": "lift-compression",
@@ -571,13 +571,13 @@
    "fh": 1238
   },
   {
-   "file": "vol-bingo",
-   "caption": "Bingo with residents at a care home",
+   "file": "vol-river",
+   "caption": "Pulling a tire out of the river on a clean-up day",
    "tag": "Volunteering",
    "cat": "Leadership",
    "w": 440,
-   "h": 587,
-   "fw": 1200,
+   "h": 481,
+   "fw": 1464,
    "fh": 1600
   },
   {
@@ -631,13 +631,13 @@
    "fh": 1200
   },
   {
-   "file": "vol-water",
-   "caption": "Running a water station at a race",
+   "file": "vol-bingo",
+   "caption": "Bingo with residents at a care home",
    "tag": "Volunteering",
    "cat": "Leadership",
    "w": 440,
-   "h": 781,
-   "fw": 901,
+   "h": 587,
+   "fw": 1200,
    "fh": 1600
   },
   {
@@ -691,13 +691,13 @@
    "fh": 538
   },
   {
-   "file": "hosp-facade",
-   "caption": "The hospital facade",
-   "tag": "Hospital",
+   "file": "vol-water",
+   "caption": "Running a water station at a race",
+   "tag": "Volunteering",
    "cat": "Leadership",
    "w": 440,
-   "h": 587,
-   "fw": 1200,
+   "h": 781,
+   "fw": 901,
    "fh": 1600
   },
   {
@@ -741,8 +741,8 @@
    "fh": 1000
   },
   {
-   "file": "hosp-mural",
-   "caption": "The Hospital Regional de Veracruz mural",
+   "file": "hosp-facade",
+   "caption": "The hospital facade",
    "tag": "Hospital",
    "cat": "Leadership",
    "w": 440,
@@ -791,14 +791,14 @@
    "fh": 1067
   },
   {
-   "file": "hosp-patient",
-   "caption": "A young patient and her surgeon",
+   "file": "hosp-mural",
+   "caption": "The Hospital Regional de Veracruz mural",
    "tag": "Hospital",
    "cat": "Leadership",
    "w": 440,
    "h": 587,
-   "fw": 960,
-   "fh": 1280
+   "fw": 1200,
+   "fh": 1600
   },
   {
    "file": "music-pov",
@@ -831,14 +831,14 @@
    "fh": 1067
   },
   {
-   "file": "hosp-talk",
-   "caption": "A teaching session on appendicitis presentation",
+   "file": "hosp-patient",
+   "caption": "A young patient and her surgeon",
    "tag": "Hospital",
    "cat": "Leadership",
-   "w": 560,
-   "h": 420,
-   "fw": 1600,
-   "fh": 1200
+   "w": 440,
+   "h": 587,
+   "fw": 960,
+   "fh": 1280
   },
   {
    "file": "music-drums",
@@ -871,14 +871,14 @@
    "fh": 1067
   },
   {
-   "file": "hosp-mri",
-   "caption": "MRI cholangiogram on the radiology workstation",
+   "file": "hosp-talk",
+   "caption": "A teaching session on appendicitis presentation",
    "tag": "Hospital",
    "cat": "Leadership",
    "w": 560,
-   "h": 384,
-   "fw": 700,
-   "fh": 480
+   "h": 420,
+   "fw": 1600,
+   "fh": 1200
   },
   {
    "file": "music-electric",
@@ -911,14 +911,14 @@
    "fh": 1000
   },
   {
-   "file": "shadow-1",
-   "caption": "In the operating room at HAEV",
+   "file": "hosp-mri",
+   "caption": "MRI cholangiogram on the radiology workstation",
    "tag": "Hospital",
    "cat": "Leadership",
-   "w": 440,
-   "h": 588,
-   "fw": 1796,
-   "fh": 2400
+   "w": 560,
+   "h": 384,
+   "fw": 700,
+   "fh": 480
   },
   {
    "file": "music-band",
@@ -949,6 +949,16 @@
    "h": 373,
    "fw": 1600,
    "fh": 1067
+  },
+  {
+   "file": "shadow-1",
+   "caption": "In the operating room at HAEV",
+   "tag": "Hospital",
+   "cat": "Leadership",
+   "w": 440,
+   "h": 588,
+   "fw": 1796,
+   "fh": 2400
   },
   {
    "file": "music-stage",
@@ -1031,14 +1041,14 @@
    "fh": 1600
   },
   {
-   "file": "perk-skeleton",
-   "caption": "Meeting Alberto, the anatomy skeleton, in class",
+   "file": "perk-class",
+   "caption": "In class with friends",
    "tag": "Perkiomen",
    "cat": "School",
-   "w": 440,
-   "h": 587,
-   "fw": 1200,
-   "fh": 1600
+   "w": 560,
+   "h": 351,
+   "fw": 1600,
+   "fh": 1002
   },
   {
    "file": "isps-apvybz2",
@@ -1061,14 +1071,14 @@
    "fh": 1500
   },
   {
-   "file": "cake-birthday",
-   "caption": "A birthday dinner in the dining hall",
+   "file": "perk-skeleton",
+   "caption": "Meeting Alberto, the anatomy skeleton, in class",
    "tag": "Perkiomen",
    "cat": "School",
-   "w": 560,
-   "h": 420,
-   "fw": 1560,
-   "fh": 1170
+   "w": 440,
+   "h": 587,
+   "fw": 1200,
+   "fh": 1600
   },
   {
    "file": "isps-apvybz",
@@ -1081,6 +1091,46 @@
    "fh": 270
   },
   {
+   "file": "ny-day",
+   "caption": "New York, with One World Trade Center behind me",
+   "tag": "United States",
+   "cat": "Places",
+   "w": 440,
+   "h": 587,
+   "fw": 960,
+   "fh": 1280
+  },
+  {
+   "file": "cake-birthday",
+   "caption": "A birthday dinner in the dining hall",
+   "tag": "Perkiomen",
+   "cat": "School",
+   "w": 560,
+   "h": 420,
+   "fw": 1560,
+   "fh": 1170
+  },
+  {
+   "file": "ny-night",
+   "caption": "By the Manhattan Bridge at night, New York",
+   "tag": "United States",
+   "cat": "Places",
+   "w": 560,
+   "h": 380,
+   "fw": 1060,
+   "fh": 720
+  },
+  {
+   "file": "perk-sky1",
+   "caption": "A winter sunset over campus",
+   "tag": "Perkiomen",
+   "cat": "School",
+   "w": 560,
+   "h": 420,
+   "fw": 1600,
+   "fh": 1200
+  },
+  {
    "file": "madrid-hat",
    "caption": "Madrid, in a bobble hat",
    "tag": "Europe",
@@ -1091,8 +1141,8 @@
    "fh": 736
   },
   {
-   "file": "perk-sky1",
-   "caption": "A winter sunset over campus",
+   "file": "perk-sky2",
+   "caption": "Dusk on the lawn",
    "tag": "Perkiomen",
    "cat": "School",
    "w": 560,
@@ -1111,8 +1161,8 @@
    "fh": 1200
   },
   {
-   "file": "perk-sky2",
-   "caption": "Dusk on the lawn",
+   "file": "perk-sky3",
+   "caption": "A rainbow after the storm",
    "tag": "Perkiomen",
    "cat": "School",
    "w": 560,
@@ -1131,26 +1181,6 @@
    "fh": 1008
   },
   {
-   "file": "perk-sky3",
-   "caption": "A rainbow after the storm",
-   "tag": "Perkiomen",
-   "cat": "School",
-   "w": 560,
-   "h": 420,
-   "fw": 1600,
-   "fh": 1200
-  },
-  {
-   "file": "sea-arms",
-   "caption": "Arms wide at dusk",
-   "tag": "Travel",
-   "cat": "Places",
-   "w": 560,
-   "h": 420,
-   "fw": 1600,
-   "fh": 1200
-  },
-  {
    "file": "exeter-banner",
    "caption": "Under the Exeter banner",
    "tag": "Exeter",
@@ -1161,8 +1191,8 @@
    "fh": 1200
   },
   {
-   "file": "sea-look",
-   "caption": "Watching the waves come in",
+   "file": "sea-arms",
+   "caption": "Arms wide at dusk",
    "tag": "Travel",
    "cat": "Places",
    "w": 560,
@@ -1181,14 +1211,14 @@
    "fh": 860
   },
   {
-   "file": "trip-beach",
-   "caption": "Sunset at the water's edge",
+   "file": "sea-look",
+   "caption": "Watching the waves come in",
    "tag": "Travel",
    "cat": "Places",
-   "w": 440,
-   "h": 587,
-   "fw": 1200,
-   "fh": 1600
+   "w": 560,
+   "h": 420,
+   "fw": 1600,
+   "fh": 1200
   },
   {
    "file": "exeter-blazer",
@@ -1201,14 +1231,14 @@
    "fh": 1200
   },
   {
-   "file": "media-balloons",
-   "caption": "Inside a room of mirrored balloons",
+   "file": "trip-beach",
+   "caption": "Sunset at the water's edge",
    "tag": "Travel",
    "cat": "Places",
    "w": 440,
    "h": 587,
-   "fw": 960,
-   "fh": 1280
+   "fw": 1200,
+   "fh": 1600
   },
   {
    "file": "exeter-dock",
@@ -1221,14 +1251,14 @@
    "fh": 1600
   },
   {
-   "file": "media-retro",
-   "caption": "A walk through a 1970s living room exhibit",
+   "file": "media-balloons",
+   "caption": "Inside a room of mirrored balloons",
    "tag": "Travel",
    "cat": "Places",
-   "w": 560,
-   "h": 420,
-   "fw": 1280,
-   "fh": 960
+   "w": 440,
+   "h": 587,
+   "fw": 960,
+   "fh": 1280
   },
   {
    "file": "exeter-river",
@@ -1239,6 +1269,16 @@
    "h": 420,
    "fw": 1600,
    "fh": 1200
+  },
+  {
+   "file": "media-retro",
+   "caption": "A walk through a 1970s living room exhibit",
+   "tag": "Travel",
+   "cat": "Places",
+   "w": 560,
+   "h": 420,
+   "fw": 1280,
+   "fh": 960
   },
   {
    "file": "exeter-quad",

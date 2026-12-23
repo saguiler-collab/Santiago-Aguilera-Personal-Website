@@ -383,7 +383,9 @@ const PAGES = [
       {
         "title": "Along the way",
         "slots": [
+          "us-8",
           "us-5",
+          "us-9",
           "us-4"
         ],
         "gallery": true
@@ -395,7 +397,9 @@ const PAGES = [
       { key: "us-2", ratio: "4 / 3", label: "Perkiomen School campus" },
       { key: "us-3", ratio: "1 / 1", label: "Pennsburg, Pennsylvania" },
       { key: "us-5", ratio: "1389 / 1500", label: "The Mexican and American flags, side by side" },
-      { key: "us-4", ratio: "3 / 4", label: "Under Cloud Gate, Chicago" }
+      { key: "us-4", ratio: "3 / 4", label: "Under Cloud Gate, Chicago" },
+      { key: "us-8", ratio: "3 / 4", label: "New York, with One World Trade Center behind me" },
+      { key: "us-9", ratio: "1060 / 720", label: "By the Manhattan Bridge at night, New York" }
     ],
     next: { title: "The academics", lede: "Two schools, and the work that came out of them.", href: "Academics.dc.html", label: "See the academics" }
   },
@@ -578,6 +582,10 @@ const PAGES = [
           ["High school basketball", "The Caimans Champions Challenge 2025, U17 Boys."],
           ["In-class debates", "Doping in sport, zoos and phones at school."]
         ]
+      },
+      {
+        "title": "Yearbook photos",
+        "slots": ["isps-26", "isps-27"]
       }
     ],
     facts: [["Years", "2021 – 2025"], ["GPA", "4.0 unweighted, 4.06 weighted"], ["School", "PreK–12, 308 students"], ["Accreditation", "NEASC"], ["Roles", "Student Council · Stronger Together"], ["Programme", "IB Middle Years Programme"], ["Result", "Highest MYP score in my class · bilingual diploma"], ["House", "Mayaro"], ["Awards", "23 class certificates, grades 7 to 10"]],
@@ -688,6 +696,8 @@ const PAGES = [
       { key: "isps-17", ratio: "975 / 1300", label: "Cutting with a circular saw in the design workshop" },
       { key: "isps-18", ratio: "848 / 480", label: "Out in front on a group run in Port of Spain" },
       { key: "isps-22", ratio: "1602 / 1666", label: "Shell Shock, our World War I class project: a trench diorama" },
+      { key: "isps-26", ratio: "1 / 1", label: "Freshman year" },
+      { key: "isps-27", ratio: "1 / 1", label: "Sophomore year" },
       { key: "isps-19", ratio: "704 / 1089", label: "In the ISPS polo, in the design workshop" },
       { key: "isps-myp", ratio: "1242 / 1500", label: "IB Middle Years Programme course results, May 2025 session" },
       { key: "isps-bil", ratio: "1147 / 1311", label: "The IB Bilingual Certificate of the Middle Years Programme, August 21, 2025" },
@@ -719,6 +729,10 @@ const PAGES = [
           [
             "Co-Editor-in-Chief and writer",
             "The Perkiomenite, the school paper."
+          ],
+          [
+            "Writer",
+            "A short story and a sestina for the Palantir, the student literary magazine."
           ],
           [
             "Dorm proctor",
@@ -769,6 +783,7 @@ const PAGES = [
           "perk-13",
           "perk-14",
           "perk-15",
+          "perk-20",
           "perk-6",
           "perk-5",
           "perk-8",
@@ -797,6 +812,7 @@ const PAGES = [
     slots: [
       { key: "perk-16", ratio: "733 / 1000", label: "At the microphone in a Perkiomen tie" },
       { key: "perk-15", ratio: "4 / 3", label: "With friends on the lawn at Perkiomen" },
+      { key: "perk-20", ratio: "1600 / 1002", label: "In class with friends" },
       { key: "perk-12", ratio: "854 / 538", label: "With the Perkiomen Panther mascot" },
       { key: "perk-1", ratio: "4 / 3", label: "Perkiomen campus" },
       { key: "perk-2", ratio: "4 / 3", label: "Medical Spirit and Promise Award, Perkiomen School" },
@@ -1847,6 +1863,16 @@ const PAGES = [
         ]
       },
       {
+        "title": "Guest speakers",
+        "body": [
+          "HOSA invites professionals to speak to students who are not familiar with the health professions. This talk was about athletic training."
+        ],
+        "slots": [
+          "hosa-8",
+          "hosa-9"
+        ]
+      },
+      {
         "title": "At the table",
         "body": [
           "HOSA's table in the dining hall, with a sign, surgical tools in their sterile packs and a model of the human torso to open up and explain.",
@@ -1871,7 +1897,9 @@ const PAGES = [
     slots: [
       { key: "hosa-1", ratio: "3 / 4", label: "Addressing the room at a school event" },
       { key: "hosa-2", ratio: "4 / 3", label: "With fellow students in the gym" },
-{ key: "hosa-6", ratio: "1125 / 1500", label: "Holding an anatomy model at the HOSA table" },
+      { key: "hosa-8", ratio: "1230 / 922", label: "Guest speakers explaining what athletic trainers do" },
+      { key: "hosa-9", ratio: "1040 / 650", label: "Students listening to the talk" },
+      { key: "hosa-6", ratio: "1125 / 1500", label: "Holding an anatomy model at the HOSA table" },
       { key: "hosa-7", ratio: "1125 / 1500", label: "The HOSA volleyball tournament, with the cancer-awareness bracelets" },
       { key: "hosa-5", ratio: "990 / 1320", label: "Poster for the HOSA and Community Service Club clothing and food drive" },
       { key: "hosa-4", ratio: "848 / 1090", label: "Poster for the Perk HOSA and La Casa Latina volleyball tournament for Childhood Cancer Awareness" }
@@ -3145,10 +3173,48 @@ const PAGES = [
   /* ------------------------------------------------------- curiosities ---- */
   {
     file: "Curiosities-Literature.dc.html", section: "curiosities", parent: { label: "Curiosities", href: "Curiosities.dc.html" },
-    eyebrow: "Curiosities · Reading", title: "Literature", lede: "Long series, read in order, usually late.",
-    desc: "Reading. Manga, long series, and whatever is currently open.",
+    eyebrow: "Curiosities · Reading and writing", title: "Literature", lede: "Long series, read in order, usually late.",
+    desc: "Reading and writing. Manga, and two pieces for the Palantir, Perkiomen School's literary magazine: the short story Sense and the sestina Savannah Grass.",
     intro: "I read mostly manga, mostly long series, usually in order and usually late at night.",
-    facts: [["Mostly", "Manga · long series"], ["Languages", "Spanish · English · French"]],
+    media: [
+      {
+        "title": "The Palantir",
+        "body": [
+          "The Palantir is the student literary magazine at Perkiomen School. In 2023 the National Council of Teachers of English rated it Superior in its REALM awards for school literary magazines. It was the first time the Palantir had entered.",
+          "Writing is a hobby of mine, and the Palantir gives me a place to put it. I have written two pieces for it, a poem and a short story."
+        ],
+        "points": [
+          ["“Savannah Grass”", "A sestina about a race around the Savannah. The same six words end the lines of every stanza, in a different order each time: champion, comrades, strides, flames, sweat and grass."],
+          ["“Sense”", "A short story in three parts, about a mother, a soldier and an old man. Each one is about what a person sees, hears and feels, and what that does to them."]
+        ]
+      }
+    ],
+    readers: [
+      {
+        "kicker": "Read them here",
+        "heading": "Two pieces for the Palantir",
+        "intro": "Both are here in full. The PDFs open in a new tab as well.",
+        "items": [
+          {
+            "kicker": "Poem",
+            "title": "Savannah Grass",
+            "pages": 2,
+            "blurb": "A sestina.",
+            "pdf": "/assets/docs/savannah-grass.pdf",
+            "dir": "/assets/docs/savannah-grass"
+          },
+          {
+            "kicker": "Short story",
+            "title": "Sense",
+            "pages": 6,
+            "blurb": "Content note: domestic violence, the death of a child, war, self-harm and terminal illness.",
+            "pdf": "/assets/docs/sense.pdf",
+            "dir": "/assets/docs/sense"
+          }
+        ]
+      }
+    ],
+    facts: [["Reads", "Manga · long series"], ["Writes", "Short stories · poems"], ["Languages", "Spanish · English · French"]],
     slots: [
       { key: "lit-1", ratio: "1600 / 1200", label: "Inside the Phillips Exeter Academy library" }
     ],
