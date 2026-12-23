@@ -732,7 +732,7 @@ const PAGES = [
           ],
           [
             "Writer",
-            "A short story and a sestina for the Palantir, the student literary magazine."
+            "A short story and a sestina, published in the 2026 Palantir, the student literary magazine."
           ],
           [
             "Dorm proctor",
@@ -3106,6 +3106,16 @@ const PAGES = [
         ]
       },
       {
+        "title": "The Scotiabank 5K, October 2024",
+        "body": [
+          "I ran the Scotiabank Women Against Breast Cancer 5K around the Queen's Park Savannah in Port of Spain as a sophomore. One of my friends, a senior, was an incredibly good runner. I kept up with him until the end, and I was the last one who did.",
+          "It inspired me to become a conditioned runner for the rest of my sophomore year. I later wrote a poem about it, “Savannah Grass”."
+        ],
+        "links": [
+          { "href": "Curiosities-Literature.dc.html", "label": "Read “Savannah Grass”" }
+        ]
+      },
+      {
         "title": "Everything else was 5Ks",
         "body": [
           "Whichever one was on that month."
@@ -3114,10 +3124,6 @@ const PAGES = [
           [
             "G2G's Grind to Give",
             "Raises money with the Mary Care Centre to rebuild a home for young women and their babies."
-          ],
-          [
-            "Scotiabank Women Against Breast Cancer",
-            "A 5K."
           ]
         ]
       },
@@ -3174,25 +3180,47 @@ const PAGES = [
   {
     file: "Curiosities-Literature.dc.html", section: "curiosities", parent: { label: "Curiosities", href: "Curiosities.dc.html" },
     eyebrow: "Curiosities · Reading and writing", title: "Literature", lede: "Long series, read in order, usually late.",
-    desc: "Reading and writing. Manga, and two pieces for the Palantir, Perkiomen School's literary magazine: the short story Sense and the sestina Savannah Grass.",
+    desc: "Reading and writing. Manga, and two pieces published in the Palantir, Perkiomen School's literary magazine: the short story Sense and the sestina Savannah Grass.",
     intro: "I read mostly manga, mostly long series, usually in order and usually late at night.",
     media: [
+      {
+        "title": "How I started writing",
+        "body": [
+          "I started in 3rd grade, making comics. I had the freedom to create my own stories and share them with people, and I could take them anywhere I wanted.",
+          "As I got older I started doing the same thing with words. I loved taking practice tests for the ERB writing test in 7th and 8th grade, and I kept improving my technique and the emotional weight of what I wrote."
+        ]
+      },
+      {
+        "title": "The ERB writing tests",
+        "body": [
+          "I took the ERB Writing Assessment Program twice at ISPS. Each time I wrote a story over two days. Both scored in the 97th percentile among independent school students in my grade."
+        ],
+        "points": [
+          ["Grade 7, spring 2022", "32 out of 36. The independent school average was 25.1."],
+          ["Grade 8, spring 2023", "34 out of 36. The independent school average was 26.1."]
+        ],
+        "slots": ["lit-2"]
+      },
       {
         "title": "The Palantir",
         "body": [
           "The Palantir is the student literary magazine at Perkiomen School. In 2023 the National Council of Teachers of English rated it Superior in its REALM awards for school literary magazines. It was the first time the Palantir had entered.",
-          "Writing is a hobby of mine, and the Palantir gives me a place to put it. I have written two pieces for it, a poem and a short story."
+          "To me it is a place where I can explore the artistic minds of my peers and friends at Perkiomen, and share my own art through poetry and storytelling with weight. Two of my pieces were published in the 2026 Palantir, a poem and a short story."
         ],
         "points": [
           ["“Savannah Grass”", "A sestina about a race around the Savannah. The same six words end the lines of every stanza, in a different order each time: champion, comrades, strides, flames, sweat and grass."],
+          ["Where it comes from", "The Queen's Park Savannah in Port of Spain, where I ran the Scotiabank 5K in October 2024."],
           ["“Sense”", "A short story in three parts, about a mother, a soldier and an old man. Each one is about what a person sees, hears and feels, and what that does to them."]
+        ],
+        "links": [
+          { "href": "Activities-Running.dc.html", "label": "The race behind the poem" }
         ]
       }
     ],
     readers: [
       {
         "kicker": "Read them here",
-        "heading": "Two pieces for the Palantir",
+        "heading": "Two pieces from the 2026 Palantir",
         "intro": "Both are here in full. The PDFs open in a new tab as well.",
         "items": [
           {
@@ -3216,7 +3244,8 @@ const PAGES = [
     ],
     facts: [["Reads", "Manga · long series"], ["Writes", "Short stories · poems"], ["Languages", "Spanish · English · French"]],
     slots: [
-      { key: "lit-1", ratio: "1600 / 1200", label: "Inside the Phillips Exeter Academy library" }
+      { key: "lit-1", ratio: "1600 / 1200", label: "Inside the Phillips Exeter Academy library" },
+      { key: "lit-2", ratio: "1600 / 700", label: "My ERB writing scores from Grade 7 and Grade 8 (student ID and teachers' names removed)" }
     ],
     next: { title: "Next: Music", lede: "Songs I know well.", href: "Curiosities-Music.dc.html", label: "Go to music" }
   },
@@ -3596,7 +3625,7 @@ ${row.points.map((pt) => Array.isArray(pt)
     : `      <li><span>${esc(pt)}</span></li>`).join("\n")}
     </ul>` : "";
   const linksHtml = (row) => row.links && row.links.length ? `
-    <p class="sa-rowlinks">${row.links.map((l) => `<a class="sa-rowlink" href="${attr(l.href)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</p>` : "";
+    <p class="sa-rowlinks">${row.links.map((l) => `<a class="sa-rowlink" href="${attr(l.href)}"${/\.dc\.html/.test(l.href) ? "" : ` target="_blank" rel="noopener"`}>${esc(l.label)}</a>`).join("")}</p>` : "";
   const textHtml = (row) => `    <h3>${esc(row.title)}</h3>
 ${(row.body || []).map((t) => `    <p>${esc(t)}</p>`).join("\n")}${pointsHtml(row)}${linksHtml(row)}`;
   const mediaRow = (row, idx) => {
