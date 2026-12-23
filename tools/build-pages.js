@@ -3193,11 +3193,12 @@ const PAGES = [
       {
         "title": "The ERB writing tests",
         "body": [
-          "I took the ERB Writing Assessment Program twice at ISPS. Each time I wrote a story over two days. Both scored in the 97th percentile among independent school students in my grade."
+          "ERB is the Educational Records Bureau, a nonprofit founded in 1927 that makes tests for schools. In its Writing Assessment Program (WrAP) you get a topic and write one piece on it. Readers score it from 1 to 6 on six things: overall development, organization, support, sentence structure, word choice and mechanics.",
+          "I took it twice at ISPS and wrote a story in the test both times. Both scored in the 97th percentile for my grade among independent schools, which is stanine 9, the top band."
         ],
         "points": [
-          ["Grade 7, spring 2022", "32 out of 36. The independent school average was 25.1."],
-          ["Grade 8, spring 2023", "34 out of 36. The independent school average was 26.1."]
+          ["Grade 7, spring 2022", "“Setting up the Plot”. 32 out of 36, with a 6 in sentence structure and word choice. The independent school average was 25.1."],
+          ["Grade 8, spring 2023", "“A Funny Thing Happened on the Way to School”. 34 out of 36, with a 6 in overall development, organization, support and word choice. The independent school average was 26.1."]
         ],
         "slots": ["lit-2"]
       },
