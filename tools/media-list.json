@@ -831,14 +831,14 @@
    "fh": 1067
   },
   {
-   "file": "hosp-patient",
-   "caption": "A young patient and her surgeon",
+   "file": "hosp-talk",
+   "caption": "A teaching session on appendicitis presentation",
    "tag": "Hospital",
    "cat": "Leadership",
-   "w": 440,
-   "h": 587,
-   "fw": 960,
-   "fh": 1280
+   "w": 560,
+   "h": 420,
+   "fw": 1600,
+   "fh": 1200
   },
   {
    "file": "music-drums",
@@ -871,14 +871,14 @@
    "fh": 1067
   },
   {
-   "file": "hosp-talk",
-   "caption": "A teaching session on appendicitis presentation",
+   "file": "hosp-mri",
+   "caption": "MRI cholangiogram on the radiology workstation",
    "tag": "Hospital",
    "cat": "Leadership",
    "w": 560,
-   "h": 420,
-   "fw": 1600,
-   "fh": 1200
+   "h": 384,
+   "fw": 700,
+   "fh": 480
   },
   {
    "file": "music-electric",
@@ -911,14 +911,14 @@
    "fh": 1000
   },
   {
-   "file": "hosp-mri",
-   "caption": "MRI cholangiogram on the radiology workstation",
+   "file": "shadow-1",
+   "caption": "In the operating room at HAEV",
    "tag": "Hospital",
    "cat": "Leadership",
-   "w": 560,
-   "h": 384,
-   "fw": 700,
-   "fh": 480
+   "w": 440,
+   "h": 588,
+   "fw": 1796,
+   "fh": 2400
   },
   {
    "file": "music-band",
@@ -949,16 +949,6 @@
    "h": 373,
    "fw": 1600,
    "fh": 1067
-  },
-  {
-   "file": "shadow-1",
-   "caption": "In the operating room at HAEV",
-   "tag": "Hospital",
-   "cat": "Leadership",
-   "w": 440,
-   "h": 588,
-   "fw": 1796,
-   "fh": 2400
   },
   {
    "file": "music-stage",
