@@ -1098,7 +1098,7 @@ const PAGES = [
         "title": "What I took from it",
         "body": [
           "A metric that is easy to optimize, like reconstruction error, is not evidence of correctness. Validation has to come from a measurement that could have proven us wrong.",
-          "Freezing a schema before looking at results, and reporting a well-supported null, is the kind of thinking I want to carry into medicine, where believing a plausible number costs more than a lower grade."
+          "Freezing a schema before looking at results, and reporting a well-supported null, is the kind of thinking I want to carry into medicine, where logistics hold weight in people's lives."
         ]
       }
     ],
@@ -1115,7 +1115,7 @@ const PAGES = [
     file: "Research-MedicalApp.dc.html", section: "research", parent: { label: "Research & projects", href: "Research.dc.html" },
     eyebrow: "Research · Technology", title: "SanaSanita", lede: "Free, offline instructions for the families of children leaving a public hospital.",
     desc: "SanaSanita, a free offline tool that tells caregivers at IMSS-Bienestar pediatric services what the doctor did not have time to say.",
-    intro: "I did not start with an app. I started by asking what actually goes wrong inside a government-funded public pediatric hospital, and then spent two weeks on the ward at the Torre Pediátrica in Veracruz writing down what I saw. Ninety-four pages of notes later, the same problem kept turning up wearing different clothes.",
+    intro: "I did not start with an app. I started by asking what actually goes wrong inside a government-funded public pediatric hospital, and then spent two weeks on the ward at the Torre Pediátrica in Veracruz writing down what I saw. Ninety-four pages of notes later, the same problem kept coming up.",
     link: { href: "https://sanasanita.vercel.app/", label: "Open SanaSanita" },
     quote: {
       text: "This really shows the medical potential of intelligence and creativity, based on the resources available.",
@@ -1191,7 +1191,7 @@ const PAGES = [
         ]
       },
       {
-        "title": "A transfer problem, not a knowledge problem",
+        "title": "Families do not get the information",
         "body": [
           "The doctor already knows what the family should do. The national medicine catalog is public. The research exists. In every case the information is real and does not reach the person who needs it at the moment they need it. That gap is what SanaSanita is built into."
         ]
@@ -1226,7 +1226,7 @@ const PAGES = [
         ]
       },
       {
-        "title": "Built for a house, not a clinic",
+        "title": "Made to use at home",
         "body": [
           "What the family leaves with is pictures first. Foods and household triggers are tapped to mark, and anything left unmarked is understood to be allowed.",
           "Medicines are chosen against the national catalog by clave, using the same fields as the paper prescription. The app builds the schedule from what the doctor entered. It does not calculate the dose, and when something is out of stock it says so rather than proposing a different drug."
@@ -1330,7 +1330,7 @@ const PAGES = [
         "title": "Grading it myself first",
       "slots": ["vz-3"],
         "body": [
-          "I graded the paper against my own criteria before anyone else did. The number is not the point. Writing down where it fell short, on purpose, is."
+          "I graded the paper against my own criteria before anyone else did, and I wrote down where it fell short."
         ],
         "points": [
           [
@@ -1979,7 +1979,7 @@ const PAGES = [
       {
         "title": "What it gave me",
         "body": [
-          "Publishing under a deadline taught me to write clearly and manage my time. Covering current events week after week taught me a lot about international relations. I now bring one habit into my research: say what the evidence supports, and no more."
+          "Publishing under a deadline taught me to write clearly and manage my time. Covering current events week after week taught me a lot about international relations. I now bring one habit into my research: I only claim what the evidence shows."
         ]
       }
     ],
@@ -2154,20 +2154,13 @@ const PAGES = [
         ]
       },
       {
-        slots: ["sana-field-teaching"],
-        title: "The case that stayed with me",
-        body: [
-          "I read an ultrasound with the team for a young girl with facial asymmetry and distinctive skin findings. Her presentation, cross-referenced against her mother's nearly identical features, pointed to a genetic condition with fewer than 300 confirmed cases worldwide. It had gone undiagnosed in the family for a lifetime."
-        ]
-      },
-      {
         title: "In the room",
         body: [
           "Most of the eleven days were spent a step behind the surgical team, watching, handing over what was asked for and keeping out of the way."
         ]
       },
       {
-        slots: ["hosp-mri"],
+        slots: ["hosp-mri", "sana-field-teaching"],
         title: "Reading the images",
         body: [
           "Imaging was part of almost every case. I saw an MRI cholangiogram of the biliary tree on the radiology workstation, and an ultrasound talked through slowly on the classroom screen."
@@ -2195,7 +2188,6 @@ const PAGES = [
       { key: "sana-field-teaching", ratio: "3 / 4", label: "Reading an ultrasound with the team" },
       { key: "hosp-mri", ratio: "3 / 2", label: "MRI cholangiogram on the radiology workstation" },
       { key: "hosp-talk", ratio: "4 / 3", label: "A teaching session on appendicitis presentation" },
-      { key: "hosp-patient", ratio: "3 / 4", label: "A young patient and her surgeon" },
       { key: "hosp-mural", ratio: "3 / 4", label: "The Hospital Regional de Veracruz mural" },
       { key: "hosp-facade", ratio: "3 / 4", label: "The hospital facade" }
     ],
@@ -2937,7 +2929,7 @@ const PAGES = [
       {
         "title": "And the mic",
         "body": [
-          "Singing is new. At a Perkiomen show I came out from behind the kit and sang “De música ligera” by Soda Stereo, in Spanish, my first language. Years of keeping time for singers taught me what they need from the band. Now I am the one who needs it."
+          "Singing is new. At a Perkiomen show I came out from behind the kit and sang “De música ligera” by Soda Stereo, in Spanish, my first language. Years of keeping time for singers taught me what they need from the band. I went from playing for singers to becoming a vocalist."
         ],
         "points": [
           ["The song", "“De música ligera”, Soda Stereo."],
@@ -3108,8 +3100,8 @@ const PAGES = [
       {
         "title": "The Scotiabank 5K, October 2024",
         "body": [
-          "I ran the Scotiabank Women Against Breast Cancer 5K around the Queen's Park Savannah in Port of Spain as a sophomore. One of my friends, a senior, was an incredibly good runner. I kept up with him until the end, and I was the last one who did.",
-          "It inspired me to become a conditioned runner for the rest of my sophomore year. I later wrote a poem about it, “Savannah Grass”."
+          "I ran the Scotiabank Women Against Breast Cancer 5K around the Queen's Park Savannah in Port of Spain as a sophomore. One of my friends, a senior, was an incredibly good runner. I was the last one who kept up with him, until near the end, when he went ahead of me.",
+          "He continued ahead and I became more and more exhausted. That feeling of losing him inspired my poem “Savannah Grass”. It also inspired me to become a conditioned runner for the rest of my sophomore year."
         ],
         "links": [
           { "href": "Curiosities-Literature.dc.html", "label": "Read “Savannah Grass”" }
@@ -3173,7 +3165,7 @@ const PAGES = [
       { key: "run-6", ratio: "848 / 480", label: "Out in front on a group run in Port of Spain" },
       { key: "run-7", ratio: "1125 / 1500", label: "Sweat, sky and earbuds, after a run" }
     ],
-    next: { title: "Curiosities", lede: "The things that are not on a form.", href: "Curiosities.dc.html", label: "See the curiosities" }
+    next: { title: "Curiosities", lede: "The things I do for fun.", href: "Curiosities.dc.html", label: "See the curiosities" }
   },
 
   /* ------------------------------------------------------- curiosities ---- */
@@ -3210,7 +3202,7 @@ const PAGES = [
         ],
         "points": [
           ["“Savannah Grass”", "A sestina about a race around the Savannah. The same six words end the lines of every stanza, in a different order each time: champion, comrades, strides, flames, sweat and grass."],
-          ["Where it comes from", "The Queen's Park Savannah in Port of Spain, where I ran the Scotiabank 5K in October 2024."],
+          ["Where it comes from", "The Scotiabank 5K I ran around the Queen's Park Savannah in Port of Spain in October 2024. The champion is the friend I kept up with until near the end, when he went ahead of me. The poem is about how it felt to lose him as I became more and more exhausted."],
           ["“Sense”", "A short story in three parts, about a mother, a soldier and an old man. Each one is about what a person sees, hears and feels, and what that does to them."]
         ],
         "links": [
@@ -3296,7 +3288,7 @@ const PAGES = [
           "The credits are not the end of a game for me. I go back for everything that is left, until the list is done."
         ],
         "points": [
-          ["Finish, then keep going", "The ending is where the collecting starts."],
+          ["Finish, then keep going", "The end of the story is the start of my journey for completion."],
           ["Every trophy", "A platinum means the whole list is done, with nothing skipped."],
           ["Why it suits me", "It rewards patience and repetition."]
         ]

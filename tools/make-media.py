@@ -77,7 +77,7 @@ add('Leadership', 'Model UN', [('mun-eagle', 'At Eagle MUNC')])
 add('Leadership', 'Volunteering', [('vol-river', 'Pulling a tire out of the river on a clean-up day'), ('vol-bingo', 'Bingo with residents at a care home'),
  ('vol-water', 'Running a water station at a race')])
 add('Leadership', 'Hospital', [
- ('hosp-facade', 'The hospital facade'), ('hosp-mural', 'The Hospital Regional de Veracruz mural'), ('hosp-patient', 'A young patient and her surgeon'),
+ ('hosp-facade', 'The hospital facade'), ('hosp-mural', 'The Hospital Regional de Veracruz mural'),
  ('hosp-talk', 'A teaching session on appendicitis presentation'),
  ('hosp-mri', 'MRI cholangiogram on the radiology workstation'), ('shadow-1', 'In the operating room at HAEV'),])
 add('Research', 'SanaSanita', [('sana-field-rounds', 'Morning case presentation'), ('sana-field-surgery', 'Laparoscopic view, mid-procedure'),
