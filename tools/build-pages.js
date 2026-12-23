@@ -3186,7 +3186,7 @@ const PAGES = [
         "title": "The ERB writing tests",
         "body": [
           "ERB is the Educational Records Bureau, a nonprofit founded in 1927 that makes tests for schools. In its Writing Assessment Program (WrAP) you get a topic and write one piece on it. Readers score it from 1 to 6 on six things: overall development, organization, support, sentence structure, word choice and mechanics.",
-          "I took it twice at ISPS and wrote a story in the test both times. Both scored in the 97th percentile for my grade among independent schools, which is stanine 9, the top band."
+          "I took it twice at ISPS. Each time I wrote a story over two days. Both scored in the 97th percentile for my grade among independent schools, which is stanine 9, the top band."
         ],
         "points": [
           ["Grade 7, spring 2022", "“Setting up the Plot”. 32 out of 36, with a 6 in sentence structure and word choice. The independent school average was 25.1."],
@@ -3919,8 +3919,93 @@ const index = home
   .replace(/((?:href|src|content)=")\.\.\/(assets\/|_ds\/)/g, "$1$2")
   .replace(/src="\.\.\/support\.js"/g, 'src="support.js"')
   .replace(/((?:href|action)=")([A-Za-z][\w .%-]*\.dc\.html)"/g, '$1pages/$2"');
-fs.writeFileSync(path.join(ROOT, "index.html"), index, "utf8");
+fs.writeFileSync(path.join(ROOT, "index.html"), withFirstPaint(index), "utf8");
 written++;
+
+/* The runtime draws the page only after React and the bundle have loaded, which left the
+   homepage blank for a second or more. This puts the bar, the title, the intro and the two
+   buttons into index.html as plain HTML with their own few styles, so they show with the
+   first bytes. The runtime scripts move below that block, because a script in the head
+   would hold back the first paint. The words come from Home.dc.html, so there is still one
+   place to edit them. The sizes and colours are the Library palette's, resolved by hand: if
+   the hero's styling changes in Home.dc.html, change it here too.
+   The block lies on top of the real page and is removed once the real title sits in exactly
+   the same spot, so nothing moves. A visitor who picked another palette does not get it. */
+function withFirstPaint(html) {
+  const pick = (re, what) => {
+    const m = html.match(re);
+    if (!m) throw new Error("first paint: could not find " + what + " in Home.dc.html");
+    return m;
+  };
+  const copy = pick(/<div class="sa-hero-copy"[\s\S]*?<\/section>/, "the hero copy")[0];
+  const part = (re, what) => {
+    const m = copy.match(re);
+    if (!m) throw new Error("first paint: could not find " + what + " in the hero copy");
+    return m;
+  };
+  const h1 = part(/<h1[^>]*>([\s\S]*?)<br><span[^>]*>([\s\S]*?)<\/span><\/h1>/, "the title");
+  const lede = part(/<p[^>]*>([\s\S]*?)<\/p>/, "the intro")[1];
+  const b1 = part(/<x-import[^>]*\.Button"[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/x-import>/, "the first button");
+  const b2 = part(/<a href="([^"]*)" class="sa-hero-ghost"[^>]*>([\s\S]*?)<\/a>/, "the second button");
+  const scripts = pick(/<script src="assets\/vendor\/react\.production[\s\S]*?<script src="[^"]*support\.js[^"]*"><\/script>\n/, "the runtime scripts")[0];
+
+  const face = (family, weight, file) => `@font-face{font-family:'${family}';font-style:normal;font-weight:${weight};font-display:swap;src:url(assets/fonts/${file}) format('woff2')}`;
+  const css = `<style>
+${face("First Fraunces", "300 700", "Fraunces-latin.woff2")}
+${face("First Plex", "300 600", "IBMPlexSans-latin.woff2")}
+body{margin:0}
+#sa-first{position:absolute;top:0;left:0;right:0;z-index:50;color:#FDFBF7;font-family:"First Plex",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;transition:opacity .2s ease-out}
+#sa-first *{box-sizing:border-box}
+html:not([data-palette="library"]) #sa-first{display:none}
+html[data-palette="library"] #sa-first:not(.out)~#dc-root{visibility:hidden}
+#sa-first a{color:inherit;text-decoration:none;white-space:nowrap}
+#sa-first .bar{position:absolute;top:0;left:0;right:0;z-index:2;height:81px;max-width:1440px;margin:0 auto;padding:0 clamp(16px,5vw,64px) 1px clamp(16px,11vw,168px);display:flex;align-items:center;gap:16px}
+#sa-first .mark{font:400 19px/31.35px "First Fraunces","Iowan Old Style",Georgia,serif;letter-spacing:-.01em}
+#sa-first .mark span{color:#8A6410}
+#sa-first .pal{width:40px;height:40px;margin-left:auto;border:1px solid;border-radius:999px;opacity:.75;display:flex;align-items:center;justify-content:center;flex:none}
+#sa-first .menu{width:48px;height:48px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font:600 10px/12px "First Plex",ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+#sa-first .menu i{width:22px;height:2px;border-radius:2px;background:currentColor}
+#sa-first .menu b{font-weight:600;margin-top:3px}
+#sa-first .hero{position:relative;min-height:92vh;display:flex;align-items:center;justify-content:center;padding:calc(81px + clamp(48px,8vh,110px)) clamp(24px,5vw,64px) clamp(72px,10vh,120px);overflow:hidden;background:radial-gradient(ellipse 120% 90% at 50% 35%,#14454a 0%,#0d3236 38%,#071e21 72%,#041214 100%)}
+#sa-first .copy{position:relative;z-index:1;width:100%;max-width:860px;text-align:center}
+#sa-first h1{margin:0;font:400 clamp(2.9rem,7.4vw,6rem)/1.04 "First Fraunces","Iowan Old Style",Georgia,serif;letter-spacing:-.032em;text-wrap:pretty}
+#sa-first h1 span{color:#D9BE7A}
+#sa-first p{margin:24px auto 0;max-width:634px;font-size:22px;line-height:1.65;text-wrap:pretty;color:rgba(253,251,247,.8)}
+#sa-first .row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:40px}
+#sa-first .row a{display:inline-flex;align-items:center;height:52px;padding:0 28px;border-radius:999px;font-size:17px;font-weight:500;line-height:1.3;letter-spacing:-.01em;background:#B08428;color:#08282A}
+#sa-first .row a+a{padding:0 26px;background:none;color:inherit;border:1px solid rgba(253,251,247,.45)}
+</style>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Fraunces-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/IBMPlexSans-latin.woff2" crossorigin>
+`;
+  const block = `<div id="sa-first">
+<div class="bar"><a class="mark" href="/">Santiago Aguilera <span>Library</span></a><span class="pal" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.6-.7 1.6-1.5 0-.5-.2-.8-.5-1.1-.3-.3-.5-.7-.5-1.1 0-.8.7-1.5 1.6-1.5H16a5 5 0 0 0 5-5c0-4.4-4-8-9-8Z"/><g fill="currentColor" stroke="none"><circle cx="7.5" cy="11.5" r="1.1"/><circle cx="10.5" cy="7.5" r="1.1"/><circle cx="15" cy="8.5" r="1.1"/></g></svg></span><span class="menu" aria-hidden="true"><i></i><i></i><i></i><b>Menu</b></span></div>
+<div class="hero"><div class="copy"><h1>${h1[1]}<br><span>${h1[2]}</span></h1>
+<p>${lede}</p>
+<div class="row"><a href="${b1[1]}">${b1[2]}</a><a href="${b2[1]}">${b2[2]}</a></div></div></div>
+</div>
+<script>(function(){
+var s=document.getElementById("sa-first"),seen=0;
+if(document.documentElement.getAttribute("data-palette")!=="library"){s.remove();return}
+function box(e){return e.getBoundingClientRect()}
+function check(){
+  var r=document.getElementById("dc-root"),h=r&&r.querySelector("h1"),n=r&&r.querySelector("header"),b=r&&r.querySelector(".sa-hero-copy a:not(.sa-hero-ghost)");
+  if(h&&n&&b){
+    seen=seen||performance.now();
+    var x=box(h),y=box(s.querySelector("h1")),same=Math.abs(x.top-y.top)<1.5&&Math.abs(x.height-y.height)<1.5&&Math.abs(box(n).height-81)<1.5;
+    if((same&&document.fonts.status==="loaded")||performance.now()-seen>2500){
+      s.className="out";s.style.pointerEvents="none";s.style.opacity="0";setTimeout(function(){s.remove()},220);return}
+  }
+  requestAnimationFrame(check);
+}
+requestAnimationFrame(check);
+})();</script>
+`;
+  return html
+    .replace(scripts, "")
+    .replace("</head>\n<body>\n", () => css + "</head>\n<body>\n" + block + scripts)
+    .replace('property="og:image" content="assets/og-image.png"', `property="og:image" content="${SITE_ORIGIN ? SITE_ORIGIN + "/" : ""}assets/og-image.png"`);
+}
 
 /* Hand-written pages are not in PAGES but still belong in the sitemap. Home is listed
    as "/" rather than Home.dc.html, matching the canonical. */
