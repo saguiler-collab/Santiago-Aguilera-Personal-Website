@@ -43,7 +43,8 @@ add('Places', 'Trinidad', [('trip-bench', 'On a bench by the water, with the dog
  ('tt-birthday', 'Turning sixteen'), ('tt-dog', 'A walk with the dog'), ('run-tired', 'Finishing a long one in Trinidad, worn out and happy')])
 add('Places', 'Travel', [('night-umbrella', 'A rainy night under a teal umbrella')])
 add('Places', 'Tobago', [('tt-beach', 'In the sea with friends, Tobago')])
-add('Places', 'United States', [('us-bean', 'Under Cloud Gate, Chicago'), ('us-flags', 'The Mexican and American flags, side by side')])
+add('Places', 'United States', [('us-bean', 'Under Cloud Gate, Chicago'), ('us-flags', 'The Mexican and American flags, side by side'),
+ ('ny-day', 'New York, with One World Trade Center behind me'), ('ny-night', 'By the Manhattan Bridge at night, New York')])
 add('Places', 'Europe', [('madrid-hat', 'Madrid, in a bobble hat'), ('trip-madrid', 'Back at La Escuelita, Madrid'), ('trip-versailles', 'The gates of Versailles')])
 add('Places', 'Travel', [('sea-arms', 'Arms wide at dusk'), ('sea-look', 'Watching the waves come in'), ('trip-beach', "Sunset at the water's edge"),
  ('media-balloons', 'Inside a room of mirrored balloons'), ('media-retro', 'A walk through a 1970s living room exhibit')])
@@ -56,7 +57,7 @@ add('School', 'Perkiomen', [('perk-room', 'My first room at Perkiomen, the start
  ('perk-blazer', 'At the microphone in a Perkiomen tie'), ('perk-awards', "Receiving the folder at Perkiomen's awards ceremony"),
  ('perk-bell', 'Ringing the bell as a procession climbs the steps, 2027 chalked underfoot'), ('perk-chalk', 'Chalking the steps with two classmates'),
  ('perk-podium', 'Stepping away from the podium at an outdoor ceremony'), ('perk-door', "Perkiomen School's post on earning the AP International Diploma"),
- ('perk-senator', 'With Senator Pennycuick'), ('perk-group', 'With friends on the lawn at Perkiomen'), ('perk-skeleton', 'Meeting Alberto, the anatomy skeleton, in class'),
+ ('perk-senator', 'With Senator Pennycuick'), ('perk-group', 'With friends on the lawn at Perkiomen'), ('perk-class', 'In class with friends'), ('perk-skeleton', 'Meeting Alberto, the anatomy skeleton, in class'),
  ('cake-birthday', 'A birthday dinner in the dining hall'), ('perk-sky1', 'A winter sunset over campus'), ('perk-sky2', 'Dusk on the lawn'), ('perk-sky3', 'A rainbow after the storm')])
 add('School', 'Exeter', [('exeter-banner', 'Under the Exeter banner'), ('exeter-shoulders', 'Celebrating under the Exeter banner'), ('exeter-blazer', 'Blazer on, sunset over the river'),
  ('exeter-dock', 'Arms out on the dock'), ('exeter-river', 'Along the river in Exeter'), ('exeter-quad', 'The quad on a bright summer day'),
@@ -69,6 +70,7 @@ add('School', 'Carnegie Mellon', [('cmu-hearts', 'The full Carnegie Mellon cohor
  ('cmu-pole', 'Looking up at the Walking to the Sky sculpture'), ('cmu-night', 'Out on S. Craig Street, Pittsburgh, after a long day')])
 add('Leadership', 'HOSA', [('hosa-mic', 'Addressing the room at a school event'), 
  ('hosa-crowd', 'With fellow students in the gym'), ('hosa-anatomy', 'Holding an anatomy model at the HOSA table'),
+ ('hosa-talk', 'Guest speakers explaining what athletic trainers do'),
  ('hosa-volleyball', 'The HOSA volleyball tournament, with the cancer-awareness bracelets')])
 add('Leadership', 'Student Council', [('stuco-room', 'Between sessions at the NASSP conference in Chicago, January 2025')])
 add('Leadership', 'Model UN', [('mun-eagle', 'At Eagle MUNC')])
