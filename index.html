@@ -21,7 +21,7 @@
 <meta property="og:description" content="This is my fifteen-year-long journey outside the United States. Student, researcher, athlete, musician.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Santiago Aguilera Library">
-<meta property="og:image" content="assets/og-image.png">
+<meta property="og:image" content="https://santiaguilera-personalwebsite.vercel.app/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script>(function(){try{
 var M={library:"light",perkiomen:"light",isps:"light",sana:"light",sky:"light",ps:"light",exeter:"light",noir:"dark",gilt:"dark",atlas:"dark",ferrari:"dark",lambo:"dark",arcade:"dark",cmu:"dark",csrx:"dark"};
@@ -36,13 +36,62 @@ d.setAttribute("data-palette-default",def);d.setAttribute("data-palette",k);d.se
      edge, so those are left to the runtime.) -->
 <link rel="preload" as="fetch" href="/pages/SiteNav.dc.html" crossorigin>
 <link rel="preload" as="fetch" href="/pages/SymbolRail.dc.html" crossorigin>
+<style>
+@font-face{font-family:'First Fraunces';font-style:normal;font-weight:300 700;font-display:swap;src:url(assets/fonts/Fraunces-latin.woff2) format('woff2')}
+@font-face{font-family:'First Plex';font-style:normal;font-weight:300 600;font-display:swap;src:url(assets/fonts/IBMPlexSans-latin.woff2) format('woff2')}
+body{margin:0}
+#sa-first{position:absolute;top:0;left:0;right:0;z-index:50;color:#FDFBF7;font-family:"First Plex",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;transition:opacity .2s ease-out}
+#sa-first *{box-sizing:border-box}
+html:not([data-palette="library"]) #sa-first{display:none}
+html[data-palette="library"] #sa-first:not(.out)~#dc-root{visibility:hidden}
+#sa-first a{color:inherit;text-decoration:none;white-space:nowrap}
+#sa-first .bar{position:absolute;top:0;left:0;right:0;z-index:2;height:81px;max-width:1440px;margin:0 auto;padding:0 clamp(16px,5vw,64px) 1px clamp(16px,11vw,168px);display:flex;align-items:center;gap:16px}
+#sa-first .mark{font:400 19px/31.35px "First Fraunces","Iowan Old Style",Georgia,serif;letter-spacing:-.01em}
+#sa-first .mark span{color:#8A6410}
+#sa-first .pal{width:40px;height:40px;margin-left:auto;border:1px solid;border-radius:999px;opacity:.75;display:flex;align-items:center;justify-content:center;flex:none}
+#sa-first .menu{width:48px;height:48px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font:600 10px/12px "First Plex",ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+#sa-first .menu i{width:22px;height:2px;border-radius:2px;background:currentColor}
+#sa-first .menu b{font-weight:600;margin-top:3px}
+#sa-first .hero{position:relative;min-height:92vh;display:flex;align-items:center;justify-content:center;padding:calc(81px + clamp(48px,8vh,110px)) clamp(24px,5vw,64px) clamp(72px,10vh,120px);overflow:hidden;background:radial-gradient(ellipse 120% 90% at 50% 35%,#14454a 0%,#0d3236 38%,#071e21 72%,#041214 100%)}
+#sa-first .copy{position:relative;z-index:1;width:100%;max-width:860px;text-align:center}
+#sa-first h1{margin:0;font:400 clamp(2.9rem,7.4vw,6rem)/1.04 "First Fraunces","Iowan Old Style",Georgia,serif;letter-spacing:-.032em;text-wrap:pretty}
+#sa-first h1 span{color:#D9BE7A}
+#sa-first p{margin:24px auto 0;max-width:634px;font-size:22px;line-height:1.65;text-wrap:pretty;color:rgba(253,251,247,.8)}
+#sa-first .row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:40px}
+#sa-first .row a{display:inline-flex;align-items:center;height:52px;padding:0 28px;border-radius:999px;font-size:17px;font-weight:500;line-height:1.3;letter-spacing:-.01em;background:#B08428;color:#08282A}
+#sa-first .row a+a{padding:0 26px;background:none;color:inherit;border:1px solid rgba(253,251,247,.45)}
+</style>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Fraunces-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/IBMPlexSans-latin.woff2" crossorigin>
+</head>
+<body>
+<div id="sa-first">
+<div class="bar"><a class="mark" href="/">Santiago Aguilera <span>Library</span></a><span class="pal" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.6-.7 1.6-1.5 0-.5-.2-.8-.5-1.1-.3-.3-.5-.7-.5-1.1 0-.8.7-1.5 1.6-1.5H16a5 5 0 0 0 5-5c0-4.4-4-8-9-8Z"/><g fill="currentColor" stroke="none"><circle cx="7.5" cy="11.5" r="1.1"/><circle cx="10.5" cy="7.5" r="1.1"/><circle cx="15" cy="8.5" r="1.1"/></g></svg></span><span class="menu" aria-hidden="true"><i></i><i></i><i></i><b>Menu</b></span></div>
+<div class="hero"><div class="copy"><h1>Santiago Aguilera<br><span>Library</span></h1>
+<p>This is my fifteen-year-long journey outside the United States. Student, researcher, athlete, musician.</p>
+<div class="row"><a href="pages/About.dc.html">Walk the timeline</a><a href="pages/Research.dc.html">See the research</a></div></div></div>
+</div>
+<script>(function(){
+var s=document.getElementById("sa-first"),seen=0;
+if(document.documentElement.getAttribute("data-palette")!=="library"){s.remove();return}
+function box(e){return e.getBoundingClientRect()}
+function check(){
+  var r=document.getElementById("dc-root"),h=r&&r.querySelector("h1"),n=r&&r.querySelector("header"),b=r&&r.querySelector(".sa-hero-copy a:not(.sa-hero-ghost)");
+  if(h&&n&&b){
+    seen=seen||performance.now();
+    var x=box(h),y=box(s.querySelector("h1")),same=Math.abs(x.top-y.top)<1.5&&Math.abs(x.height-y.height)<1.5&&Math.abs(box(n).height-81)<1.5;
+    if((same&&document.fonts.status==="loaded")||performance.now()-seen>2500){
+      s.className="out";s.style.pointerEvents="none";s.style.opacity="0";setTimeout(function(){s.remove()},220);return}
+  }
+  requestAnimationFrame(check);
+}
+requestAnimationFrame(check);
+})();</script>
 <script src="assets/vendor/react.production.min.js"></script>
 <script src="assets/vendor/react-dom.production.min.js"></script>
 <script src="assets/site-config.js?v=b2750610"></script>
 <script>window.__SA_COMPONENT_DIR="/pages";</script>
 <script src="../support.js?v=a8b6c566"></script>
-</head>
-<body>
 <x-dc>
 <helmet>
 <link rel="stylesheet" href="_ds/santiago-aguilera-design-system-9830153d-9277-4c73-8263-d161c385797f/styles.css">
@@ -68,7 +117,7 @@ a{color:var(--sa-link)}a:hover{color:var(--sa-link-hover)}
 /* --sa-nav-h is refined by JS once the real header is measured; the hero is pulled up
    behind the sticky nav so the bar floats over the night sky instead of sitting on a
    white strip above it. */
-:root{--sa-nav-h:80px}
+:root{--sa-nav-h:81px}
 .sa-hero{position:relative;min-height:92vh;display:flex;align-items:center;justify-content:center;
   margin-top:calc(-1 * var(--sa-nav-h));
   padding:calc(var(--sa-nav-h) + clamp(48px,8vh,110px)) clamp(24px,5vw,64px) clamp(72px,10vh,120px);
@@ -99,172 +148,172 @@ a{color:var(--sa-link)}a:hover{color:var(--sa-link-hover)}
   <div ref="{{ floatLayer }}" class="sa-float-layer" aria-hidden="true">
     <div class="sa-float" style="width:clamp(49px,5.2vw,74px)">
       <div class="sa-float-inner" style="rotate:-3.2deg">
-        <img src="/assets/photos/hero/hosp-or.jpg" width="135" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:135 / 180">
+        <img loading="lazy" src="/assets/photos/hero/hosp-or.jpg" width="135" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:135 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(43px,4.6vw,66px)">
       <div class="sa-float-inner" style="rotate:2deg">
-        <img src="/assets/photos/hero/cmu-present.jpg" width="139" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:139 / 180">
+        <img loading="lazy" src="/assets/photos/hero/cmu-present.jpg" width="139" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:139 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(53px,5.6vw,80px)">
       <div class="sa-float-inner" style="rotate:-2.8deg">
-        <img src="/assets/photos/hero/cmu-lobby.jpg" width="180" height="117" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 117">
+        <img loading="lazy" src="/assets/photos/hero/cmu-lobby.jpg" width="180" height="117" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 117">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(45px,4.8vw,69px)">
       <div class="sa-float-inner" style="rotate:2.6deg">
-        <img src="/assets/photos/hero/vol-river.jpg" width="165" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:165 / 180">
+        <img loading="lazy" src="/assets/photos/hero/vol-river.jpg" width="165" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:165 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(41px,4.4vw,63px)">
       <div class="sa-float-inner" style="rotate:-2.6deg">
-        <img src="/assets/photos/hero/cmu-pole.jpg" width="135" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:135 / 180">
+        <img loading="lazy" src="/assets/photos/hero/cmu-pole.jpg" width="135" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:135 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(43px,4.6vw,66px)">
       <div class="sa-float-inner" style="rotate:1.6deg">
-        <img src="/assets/photos/hero/hosa-mic.jpg" width="135" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:135 / 180">
+        <img loading="lazy" src="/assets/photos/hero/hosa-mic.jpg" width="135" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:135 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(39px,4.2vw,60px)">
       <div class="sa-float-inner" style="rotate:-1.9deg">
-        <img src="/assets/photos/hero/about-church.jpg" width="122" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:122 / 180">
+        <img loading="lazy" src="/assets/photos/hero/about-church.jpg" width="122" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:122 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(41px,4.4vw,63px)">
       <div class="sa-float-inner" style="rotate:1.7deg">
-        <img src="/assets/photos/hero/me-dog.jpg" width="135" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:135 / 180">
+        <img loading="lazy" src="/assets/photos/hero/me-dog.jpg" width="135" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:135 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(47px,5.0vw,72px)">
       <div class="sa-float-inner" style="rotate:-2.2deg">
-        <img src="/assets/photos/hero/me-tired.jpg" width="180" height="148" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 148">
+        <img loading="lazy" src="/assets/photos/hero/me-tired.jpg" width="180" height="148" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 148">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(43px,4.6vw,66px)">
       <div class="sa-float-inner" style="rotate:2.5deg">
-        <img src="/assets/photos/hero/kid-vest.jpg" width="180" height="157" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 157">
+        <img loading="lazy" src="/assets/photos/hero/kid-vest.jpg" width="180" height="157" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 157">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(49px,5.2vw,74px)">
       <div class="sa-float-inner" style="rotate:-1.7deg">
-        <img src="/assets/photos/hero/kid-camp.jpg" width="180" height="120" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 120">
+        <img loading="lazy" src="/assets/photos/hero/kid-camp.jpg" width="180" height="120" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 120">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(47px,5.0vw,72px)">
       <div class="sa-float-inner" style="rotate:-2.0deg">
-        <img src="/assets/photos/hero/me-drums.jpg" width="180" height="153" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 153">
+        <img loading="lazy" src="/assets/photos/hero/me-drums.jpg" width="180" height="153" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 153">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(47px,5.0vw,72px)">
       <div class="sa-float-inner" style="rotate:2.3deg">
-        <img src="/assets/photos/hero/me-cake.jpg" width="180" height="144" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 144">
+        <img loading="lazy" src="/assets/photos/hero/me-cake.jpg" width="180" height="144" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 144">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:-1.8deg">
-        <img src="/assets/photos/hero/me-tux.jpg" width="180" height="173" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 173">
+        <img loading="lazy" src="/assets/photos/hero/me-tux.jpg" width="180" height="173" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 173">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(45px,4.8vw,69px)">
       <div class="sa-float-inner" style="rotate:2.0deg">
-        <img src="/assets/photos/hero/me-edrums.jpg" width="180" height="153" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 153">
+        <img loading="lazy" src="/assets/photos/hero/me-edrums.jpg" width="180" height="153" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 153">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(45px,4.8vw,69px)">
       <div class="sa-float-inner" style="rotate:-2.4deg">
-        <img src="/assets/photos/hero/me-gym.jpg" width="180" height="162" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 162">
+        <img loading="lazy" src="/assets/photos/hero/me-gym.jpg" width="180" height="162" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 162">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:1.7deg">
-        <img src="/assets/photos/hero/me-skeleton.jpg" width="180" height="153" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 153">
+        <img loading="lazy" src="/assets/photos/hero/me-skeleton.jpg" width="180" height="153" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 153">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(47px,5.0vw,72px)">
       <div class="sa-float-inner" style="rotate:-2.1deg">
-        <img src="/assets/photos/hero/me-cmu.jpg" width="180" height="146" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 146">
+        <img loading="lazy" src="/assets/photos/hero/me-cmu.jpg" width="180" height="146" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 146">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(43px,4.6vw,66px)">
       <div class="sa-float-inner" style="rotate:2.2deg">
-        <img src="/assets/photos/hero/me-balloons.jpg" width="180" height="155" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 155">
+        <img loading="lazy" src="/assets/photos/hero/me-balloons.jpg" width="180" height="155" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 155">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:2.1deg">
-        <img src="/assets/photos/hero/me-ap.jpg" width="180" height="162" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 162">
+        <img loading="lazy" src="/assets/photos/hero/me-ap.jpg" width="180" height="162" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 162">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:-1.9deg">
-        <img src="/assets/photos/hero/me-exhibit.jpg" width="180" height="171" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 171">
+        <img loading="lazy" src="/assets/photos/hero/me-exhibit.jpg" width="180" height="171" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 171">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:1.9deg">
-        <img src="/assets/photos/hero/me-isps.jpg" width="170" height="153" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:170 / 153">
+        <img loading="lazy" src="/assets/photos/hero/me-isps.jpg" width="170" height="153" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:170 / 153">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:-1.8deg">
-        <img src="/assets/photos/hero/me-paws.jpg" width="170" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:170 / 180">
+        <img loading="lazy" src="/assets/photos/hero/me-paws.jpg" width="170" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:170 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:2.2deg">
-        <img src="/assets/photos/hero/me-smile.jpg" width="180" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 180">
+        <img loading="lazy" src="/assets/photos/hero/me-smile.jpg" width="180" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:2.2deg">
-        <img src="/assets/photos/hero/me-grass.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
+        <img loading="lazy" src="/assets/photos/hero/me-grass.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(48px,5vw,72px)">
       <div class="sa-float-inner" style="rotate:2.6deg">
-        <img src="/assets/photos/hero/me-sing.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
+        <img loading="lazy" src="/assets/photos/hero/me-sing.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:-2.4deg">
-        <img src="/assets/photos/hero/me-staffband.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
+        <img loading="lazy" src="/assets/photos/hero/me-staffband.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:2.2deg">
-        <img src="/assets/photos/hero/me-tent.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
+        <img loading="lazy" src="/assets/photos/hero/me-tent.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(44px,4.6vw,66px)">
       <div class="sa-float-inner" style="rotate:-2.0deg">
-        <img src="/assets/photos/hero/me-sky.jpg" width="170" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:170 / 180">
+        <img loading="lazy" src="/assets/photos/hero/me-sky.jpg" width="170" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:170 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(48px,5vw,72px)">
       <div class="sa-float-inner" style="rotate:-2.4deg">
-        <img src="/assets/photos/hero/me-prock.jpg" width="180" height="153" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 153">
+        <img loading="lazy" src="/assets/photos/hero/me-prock.jpg" width="180" height="153" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 153">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(44px,4.6vw,66px)">
       <div class="sa-float-inner" style="rotate:1.8deg">
-        <img src="/assets/photos/hero/me-blazer.jpg" width="170" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:170 / 180">
+        <img loading="lazy" src="/assets/photos/hero/me-blazer.jpg" width="170" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:170 / 180">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:-1.6deg">
-        <img src="/assets/photos/hero/me-prock2.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
+        <img loading="lazy" src="/assets/photos/hero/me-prock2.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(46px,4.8vw,70px)">
       <div class="sa-float-inner" style="rotate:2.0deg">
-        <img src="/assets/photos/hero/me-awards.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
+        <img loading="lazy" src="/assets/photos/hero/me-awards.jpg" width="180" height="160" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:180 / 160">
       </div>
     </div>
     <div class="sa-float" style="width:clamp(44px,4.6vw,66px)">
       <div class="sa-float-inner" style="rotate:-2.2deg">
-        <img src="/assets/photos/hero/me-purple.jpg" width="170" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:170 / 180">
+        <img loading="lazy" src="/assets/photos/hero/me-purple.jpg" width="170" height="180" alt="" decoding="async" draggable="false" style="display:block;width:100%;height:auto;aspect-ratio:170 / 180">
       </div>
     </div>
   </div>
@@ -439,7 +488,15 @@ class Component extends DCLogic {
       const header = document.querySelector("header");
       if (header) document.documentElement.style.setProperty("--sa-nav-h", header.offsetHeight + "px");
     };
-    syncNavHeight();
+    // The bar can arrive before its styles do, and is then twice as tall as it ends up.
+    // Watching it keeps the hero from settling in the wrong place.
+    const watchHeader = () => {
+      const header = document.querySelector("header");
+      if (!header) { this._navRaf = requestAnimationFrame(watchHeader); return; }
+      syncNavHeight();
+      if (window.ResizeObserver) { this._navRO = new ResizeObserver(syncNavHeight); this._navRO.observe(header); }
+    };
+    watchHeader();
     this._onResize = syncNavHeight;
     addEventListener("resize", this._onResize, { passive: true });
 
@@ -618,6 +675,8 @@ class Component extends DCLogic {
 
   componentWillUnmount() {
     removeEventListener("resize", this._onResize);
+    cancelAnimationFrame(this._navRaf);
+    if (this._navRO) this._navRO.disconnect();
     if (this._onFloatResize) removeEventListener("resize", this._onFloatResize);
     cancelAnimationFrame(this._raf);
     if (this._heroIO) this._heroIO.disconnect();
