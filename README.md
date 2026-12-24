@@ -221,7 +221,7 @@ node tools/make-og-image.js     # needs Playwright available
 ├── Research            CellAtlas GBM · SanaSanita · Venezuelan Immigration
 ├── Leadership          HOSA · GVMUN · Student Council · Shadowing · Volunteering · Perkiomenite
 ├── Activities          Swimming · Weightlifting · Drums & Music
-├── Curiosities         Literature · Music · Video Games
+├── Curiosities         Literature · Music
 ├── Media               Photos and video
 └── Contact             The form, which posts to /api/contact
 ```

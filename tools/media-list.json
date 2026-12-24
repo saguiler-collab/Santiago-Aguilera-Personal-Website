@@ -71,16 +71,6 @@
    "fh": 1790
   },
   {
-   "file": "games-artorias",
-   "caption": "Dark Souls",
-   "tag": "Video games",
-   "cat": "Games",
-   "w": 560,
-   "h": 420,
-   "fw": 1600,
-   "fh": 1200
-  },
-  {
    "file": "photo-tux",
    "caption": "Dressed up on the lawn",
    "tag": "Me",
@@ -149,16 +139,6 @@
    "h": 587,
    "fw": 1798,
    "fh": 2400
-  },
-  {
-   "file": "games-solaire",
-   "caption": "Dark Souls, with Solaire",
-   "tag": "Video games",
-   "cat": "Games",
-   "w": 440,
-   "h": 587,
-   "fw": 1200,
-   "fh": 1600
   },
   {
    "file": "tt-grass",
@@ -231,16 +211,6 @@
    "fh": 2400
   },
   {
-   "file": "games-zelda",
-   "caption": "The Wind Waker HD on the Wii U",
-   "tag": "Video games",
-   "cat": "Games",
-   "w": 560,
-   "h": 420,
-   "fw": 1600,
-   "fh": 1200
-  },
-  {
    "file": "me-dog",
    "caption": "Carrying the dog",
    "tag": "Me",
@@ -309,16 +279,6 @@
    "h": 469,
    "fw": 2200,
    "fh": 1841
-  },
-  {
-   "file": "games-rb1",
-   "caption": "Sunset over the hills, in-game",
-   "tag": "Video games",
-   "cat": "Games",
-   "w": 560,
-   "h": 357,
-   "fw": 1600,
-   "fh": 1021
   },
   {
    "file": "us-fifteen",
@@ -391,16 +351,6 @@
    "fh": 1600
   },
   {
-   "file": "games-rb2",
-   "caption": "A full moon through the grass, in-game",
-   "tag": "Video games",
-   "cat": "Games",
-   "w": 560,
-   "h": 364,
-   "fw": 1600,
-   "fh": 1039
-  },
-  {
    "file": "perk-smile",
    "caption": "Happy in the blazer and tie",
    "tag": "Me",
@@ -459,16 +409,6 @@
    "h": 587,
    "fw": 1050,
    "fh": 1400
-  },
-  {
-   "file": "games-rb3",
-   "caption": "Facing the sun, in-game",
-   "tag": "Video games",
-   "cat": "Games",
-   "w": 560,
-   "h": 383,
-   "fw": 1600,
-   "fh": 1093
   },
   {
    "file": "me-sky",
@@ -531,16 +471,6 @@
    "fh": 1400
   },
   {
-   "file": "games-totk",
-   "caption": "The Demon Dragon, the final boss of Zelda: Tears of the Kingdom",
-   "tag": "Video games",
-   "cat": "Games",
-   "w": 560,
-   "h": 315,
-   "fw": 1400,
-   "fh": 787
-  },
-  {
    "file": "music-prock",
    "caption": "Drumming under the tent in a PRock shirt",
    "tag": "Music",
@@ -591,16 +521,6 @@
    "fh": 1500
   },
   {
-   "file": "games-rb4",
-   "caption": "Golden hour over the grass, in-game",
-   "tag": "Video games",
-   "cat": "Games",
-   "w": 560,
-   "h": 359,
-   "fw": 1600,
-   "fh": 1026
-  },
-  {
    "file": "music-stagefist",
    "caption": "Fists up on stage, the lights behind",
    "tag": "Music",
@@ -649,16 +569,6 @@
    "h": 378,
    "fw": 1600,
    "fh": 1080
-  },
-  {
-   "file": "games-rb5",
-   "caption": "Watching the sun go down, in-game",
-   "tag": "Video games",
-   "cat": "Games",
-   "w": 560,
-   "h": 357,
-   "fw": 1600,
-   "fh": 1021
   },
   {
    "file": "music-redkit",
@@ -1475,7 +1385,6 @@
   "School",
   "Leadership",
   "Sport",
-  "Research",
-  "Games"
+  "Research"
  ]
 }
