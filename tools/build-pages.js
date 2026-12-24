@@ -114,8 +114,7 @@ const GROUPS = {
   ]},
   curiosities: { title: "Curiosities", items: [
     { label: "Literature", href: "Curiosities-Literature.dc.html" },
-    { label: "Music", href: "Curiosities-Music.dc.html" },
-    { label: "Video Games", href: "Curiosities-Videogames.dc.html" }
+    { label: "Music", href: "Curiosities-Music.dc.html" }
   ]}
 };
 
@@ -135,8 +134,7 @@ const PAGE_PALETTE = {
   "Research-CellAtlas.dc.html": "atlas",
   "Research-MedicalApp.dc.html": "sana",
   "Research-Venezuela.dc.html": "sky",
-  "Research-CSRx.dc.html": "csrx",
-  "Curiosities-Videogames.dc.html": "arcade"
+  "Research-CSRx.dc.html": "csrx"
 };
 const paletteFor = (p) => PAGE_PALETTE[p.file] || SECTION_PALETTE[p.section] || "library";
 
@@ -198,7 +196,7 @@ const PAGES = [
       { eyebrow: "Road racing", title: "Running", href: "Activities-Running.dc.html", body: "The RBC Race for the Kids 15K, three years running, and years of 5Ks across Trinidad." }
     ],
     slots: [{ key: "activities-hero", ratio: "1050 / 1400", label: "In the Perkiomen weight room" }],
-    next: { title: "What I do with the rest of it", lede: "Languages, manga, and whatever the group is playing.", href: "Curiosities.dc.html", label: "See the curiosities" }
+    next: { title: "What I do with the rest of it", lede: "Languages, manga, writing and music.", href: "Curiosities.dc.html", label: "See the curiosities" }
   },
 
   /* ------------------------------------------------------------ places ---- */
@@ -3274,116 +3272,8 @@ const PAGES = [
     slots: [
       { key: "music-listen-1", ratio: "1125 / 1500", label: "Earbuds in, after a run" }
     ],
-    next: { title: "Next: Video games", lede: "Platinum trophies, Yakuza and Dark Souls.", href: "Curiosities-Videogames.dc.html", label: "Go to video games" }
+    next: { title: "Photos and video", lede: "Cities, meets, the kit, the committee room.", href: "Media.dc.html", label: "See the media" }
   },
-  {
-    file: "Curiosities-Videogames.dc.html", section: "curiosities", parent: { label: "Curiosities", href: "Curiosities.dc.html" },
-    eyebrow: "Curiosities · Games", title: "Video games", lede: "I finish games. Every trophy, to the last one.",
-    desc: "Video games, played to completion: three platinum trophies, and a love of the Yakuza games, hack and slash, and Dark Souls.",
-    intro: "I like to finish a game completely, down to the last trophy. Yakuza, hack and slash and Dark Souls are where that shows.",
-    media: [
-      {
-        "title": "Finishing games",
-        "body": [
-          "The credits are not the end of a game for me. I go back for everything that is left, until the list is done."
-        ],
-        "points": [
-          ["Finish, then keep going", "The end of the story is the start of my journey for completion."],
-          ["Every trophy", "A platinum means the whole list is done, with nothing skipped."],
-          ["Why it suits me", "It rewards patience and repetition."]
-        ]
-      },
-      {
-        "title": "Three platinum trophies",
-        "body": [
-          "A platinum is the proof: every other trophy in the game is done. These are screenshots from my PlayStation trophy pages, and between them they cover 140 trophies."
-        ],
-        "points": [
-          [
-            "Dark Souls: Remastered",
-            "PS4. 41 of 41 trophies, platinum earned June 19, 2025."
-          ],
-          [
-            "Like a Dragon Gaiden: The Man Who Erased His Name",
-            "PS5. 62 of 62, platinum earned May 20, 2025."
-          ],
-          [
-            "God of War",
-            "PS4. 37 of 37, platinum earned February 19, 2023."
-          ]
-        ]
-      },
-      {
-        "title": "The trophy pages",
-        "slots": [
-          "plat-1",
-          "plat-2",
-          "plat-5"
-        ],
-        "gallery": true
-      },
-      {
-        "title": "What I keep coming back to",
-        "body": [
-          "Three things: the Yakuza and Like a Dragon games, hack and slash games, and the Dark Souls games."
-        ],
-        "points": [
-          [
-            "Yakuza",
-            "Long, character-driven stories I want to see through to the end, and then past it: Like a Dragon Gaiden ended at 62 of 62."
-          ],
-          [
-            "Hack and slash",
-            "God of War, finished to 100%."
-          ],
-          [
-            "Dark Souls",
-            "Remastered, completed to the last trophy. It teaches by letting you fail and try again."
-          ]
-        ]
-      },
-      {
-        "title": "The same habit",
-        "body": [
-          "Wanting the whole list is the same way I train and study. I keep going until it is done: a lift program run for months, a result checked until it holds, a Duolingo streak kept for a year."
-        ]
-      },
-      {
-        "title": "The light in the grass",
-        "body": [
-          "Not every screenshot I keep is about a trophy. Some are just the light: a low sun over a field of tall grass, a full moon behind clouds, a straw-hat avatar standing in the middle of it."
-        ],
-        "slots": ["games-rb-1", "games-rb-2", "games-rb-3", "games-rb-4", "games-rb-5"],
-        "gallery": true
-      },
-
-      {
-        "title": "Screens",
-        "slots": [
-          "games-4",
-          "games-2",
-          "games-3"
-        ],
-        "gallery": true
-      }
-    ],
-    facts: [["Style", "Finishing games to 100%"], ["Favorites", "Yakuza · hack and slash · Dark Souls"], ["Platinums", "3"], ["Trophies earned", "140 across the three"]],
-    slots: [
-      { key: "games-1", ratio: "4 / 3", label: "Dark Souls" },
-      { key: "games-2", ratio: "3 / 4", label: "Dark Souls, with Solaire" },
-      { key: "games-3", ratio: "4 / 3", label: "The Wind Waker HD on the Wii U" },
-      { key: "games-rb-1", ratio: "1600 / 1021", label: "Sunset over the hills, in-game" },
-      { key: "games-rb-2", ratio: "1600 / 1039", label: "A full moon through the grass, in-game" },
-      { key: "games-rb-3", ratio: "1600 / 1093", label: "Facing the sun, in-game" },
-      { key: "games-rb-4", ratio: "1600 / 1026", label: "Golden hour over the grass, in-game" },
-      { key: "games-rb-5", ratio: "1600 / 1021", label: "Watching the sun go down, in-game" },
-      { key: "games-4", ratio: "1400 / 787", label: "The Demon Dragon, the final boss of Zelda: Tears of the Kingdom" },
-      { key: "plat-1", ratio: "1400 / 400", label: "Dark Souls: Remastered trophy page" },
-      { key: "plat-2", ratio: "1400 / 400", label: "Like a Dragon Gaiden trophy page" },
-      { key: "plat-5", ratio: "1400 / 399", label: "God of War trophy page" }
-    ],
-    next: { title: "Media", lede: "Photos and video from six countries.", href: "Media.dc.html", label: "See the media" }
-  }
 ];
 
 /* ------------------------------------------------------------ template ---- */
@@ -4125,13 +4015,13 @@ function spiralSvg() {
 {
   const CARD_IMG = {
     "About.dc.html": "about-church", "Academics.dc.html": "exeter-banner", "Research.dc.html": "cmu-lab", "Leadership.dc.html": "hosa-mic",
-    "Activities.dc.html": "lift-squat", "Curiosities.dc.html": "games-artorias", "Media.dc.html": "trip-versailles",
+    "Activities.dc.html": "lift-squat", "Curiosities.dc.html": "exeter-library", "Media.dc.html": "trip-versailles",
     "Leadership-HOSA.dc.html": "hosa-anatomy", "Leadership-GVMUN.dc.html": "gvmun-article", "Leadership-StudentCouncil.dc.html": "stuco-room", "Leadership-MUN.dc.html": "mun-eagle", "Leadership-Shadowing.dc.html": "hosp-or",
     "Leadership-Volunteering.dc.html": "vol-river", "Leadership-Perkiomenite.dc.html": "perkmt", "Activities-Swimming.dc.html": "swim-blocks", "Activities-Weightlifting.dc.html": "lift-squat",
     "Drums.dc.html": "music-drums", "Drums-SonoArte.dc.html": "music-electric", "Drums-Instruments.dc.html": "music-instruments", "Drums-APVybz.dc.html": "isps-apvybz", "Drums-Musicals.dc.html": "music-musicals", "Drums-MYPPortfolio.dc.html": "music-eportfolio", "Drums-Rockband.dc.html": "music-stage", "Activities-Running.dc.html": "run-tired", "Academics-ISPS.dc.html": "isps-me",
     "Academics-Perkiomen.dc.html": "perk-paws", "Academics-ExeterSummer.dc.html": "exeter-banner", "Academics-CompBio.dc.html": "cmu-friends",
     "Research-CellAtlas.dc.html": "gbm-3", "Research-MedicalApp.dc.html": "field-notes", "Research-CSRx.dc.html": "cert-csrx",
-    "Research-Venezuela.dc.html": "vz-exhibit", "Curiosities-Videogames.dc.html": "games-artorias", "Curiosities-Music.dc.html": "music-band",
+    "Research-Venezuela.dc.html": "vz-exhibit", "Curiosities-Music.dc.html": "music-band",
     "Curiosities-Literature.dc.html": "sea-look", "Place-Mexico.dc.html": "kid-pirate", "Place-Colombia.dc.html": "co-mammoth",
     "Place-Panama.dc.html": "pa-ancon", "Place-Trinidad.dc.html": "trip-bench", "Place-UnitedStates.dc.html": "perk-paws"
   };

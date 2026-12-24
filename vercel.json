@@ -10,6 +10,11 @@
       "source": "/pages/Activities-Music.dc.html",
       "destination": "/pages/Drums.dc.html",
       "permanent": true
+    },
+    {
+      "source": "/pages/Curiosities-Videogames.dc.html",
+      "destination": "/pages/Curiosities.dc.html",
+      "permanent": false
     }
   ],
   "headers": [

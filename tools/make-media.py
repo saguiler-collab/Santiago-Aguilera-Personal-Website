@@ -12,7 +12,7 @@ PH = os.path.join(ROOT, 'assets', 'photos')
 TH = os.path.join(PH, 'thumb')
 os.makedirs(TH, exist_ok=True)
 
-# (file, caption, tag, category)   categories: Me, Music, Places, School, Leadership, Sport, Research, Games
+# (file, caption, tag, category)   categories: Me, Music, Places, School, Leadership, Sport, Research
 L = []
 def add(cat, tag, items):
     for f, cap in items: L.append((f, cap, tag, cat))
@@ -89,12 +89,9 @@ add('Sport', 'Weightlifting', [('lift-squat', 'Back squats'), ('lift-mirror', 'B
  ('lift-blue', 'In the Perkiomen weight room, paw print on the wall'),
  ('lift-compression', 'Belt and wrist straps on in the Perkiomen weight room'), ('lift-press', 'Grinding out a rep on the shoulder press')])
 add('Sport', 'Running', [('run-bibs', 'RBC Race for the Kids, 15K bibs'), ('run-thumbs', 'Mid-race, 15K, bib 437'), ('run-yellow', 'Out in front on a group run in Port of Spain')])
-add('Games', 'Video games', [('games-artorias', 'Dark Souls'), ('games-solaire', 'Dark Souls, with Solaire'), ('games-zelda', 'The Wind Waker HD on the Wii U'),
- ('games-rb1', 'Sunset over the hills, in-game'), ('games-rb2', 'A full moon through the grass, in-game'), ('games-rb3', 'Facing the sun, in-game'),
- ('games-totk', 'The Demon Dragon, the final boss of Zelda: Tears of the Kingdom'), ('games-rb4', 'Golden hour over the grass, in-game'), ('games-rb5', 'Watching the sun go down, in-game')])
 
 # round-robin across categories so the grid is not 14 Exeter photos in a row
-order = ['Me', 'Music', 'Places', 'School', 'Leadership', 'Sport', 'Research', 'Games']
+order = ['Me', 'Music', 'Places', 'School', 'Leadership', 'Sport', 'Research']
 groups = {c: [x for x in L if x[3] == c] for c in order}
 mixed = [x for tup in itertools.zip_longest(*[groups[c] for c in order]) for x in tup if x]
 out, seen = [], set()
